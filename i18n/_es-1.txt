@@ -1,0 +1,287 @@
+0|Aplicaciones robóticas en todas las industrias | Rentobots
+1|Descubra cómo la robótica puede apoyar a industrias, empresas, educación, eventos y operaciones reales mediante aplicaciones robóticas innovadoras.
+2|Aplicaciones robóticas | Rentobots
+3|Descubra aplicaciones reales de la robótica en todas las industrias.
+4|Rentobots — Alquila un robot. Conquista la sala.
+5|Rentobots — Robots para un mañana mejor
+6|Principal
+7|Idioma
+8|Menú
+9|Menú móvil
+10|Sectores de un vistazo
+11|Elija un sector
+12|Rentobots en Instagram
+13|Rentobots en Facebook
+14|Rentobots en LinkedIn
+15|Contactar con Rentobots
+16|Modelos de robots
+17|Cerrar
+18|Inicio
+19|Robots <0/>
+20|Productos
+21|Soluciones
+22|Servicios <0/>
+23|Servicios
+24|Programas
+25|Empresa <0/>
+26|Casos de éxito
+27|Hágase socio
+28|Viaje a China
+29|Alquilar un robot
+30|Robots
+31|Empresa
+32|Aplicaciones
+33|Dónde <0>trabaja Rentobots.</0>
+34|Desde escenarios de eventos hasta plantas de fábrica, los robots asumen los trabajos repetitivos, arriesgados o que simplemente necesitan un momento «wow». Aquí ve dónde encajan nuestros robots humanoides y cuadrúpedos, y qué hacen realmente.
+35|Fabricación
+36|Automatización de líneas de montaje 24/7, soldadura de precisión e inspección de calidad a escala.
+37|Explorar fabricación →
+38|Entretenimiento
+39|Apariciones de robots, momentos en escenario e interacción con el público en lanzamientos, ferias y celebraciones.
+40|Explorar entretenimiento →
+41|Logística
+42|Preparación de pedidos, clasificación y entrega de última milla con un rendimiento sin precedentes.
+43|Explorar logística →
+44|Investigación
+45|Entornos de I+D, manipulación de materiales peligrosos y recogida de datos en lugares remotos.
+46|Explorar investigación →
+47|Salud
+48|Asistencia a pacientes, entrega de medicamentos y apoyo en desinfección en entornos clínicos.
+49|Explorar salud →
+50|Educación
+51|Demostraciones en vivo, talleres prácticos y nuestro programa Industria–Instituto para universidades.
+52|Explorar educación →
+53|Explorar por sector
+54|Qué hace un robot en el trabajo.
+55|Disponible ahora
+56|El momento que todos los invitados graban.
+57|Aquí empezó Rentobots. Pachu y Kuttappan reciben a los invitados, entran en escena, posan para fotos y convierten lanzamientos, ferias, bodas y fiestas en el evento del que todos hablan.
+58|Plataforma robótica
+59|Pachu (humanoide) · Kuttappan (perro robot)
+60|Reservar para su evento
+61|Qué hace el robot
+62|<0></0>Recibe a los invitados en la entrada
+63|<0></0>Entradas en escena, presentaciones y cortes de cinta
+64|<0></0>Momentos de foto y bailes
+65|<0></0>Atrae público en stands y centros comerciales
+66|Por qué funciona
+67|Atención
+68|Atrae público al instante
+69|Compartible
+70|Hecho para reels y fotos
+71|Memorable
+72|Los invitados hablan de ello durante semanas
+73|Cómo funciona un despliegue
+74|De la primera llamada al robot en el lugar.
+75|Los mismos cuatro pasos, sea un evento de una noche o un piloto más largo en su empresa.
+76|Cuéntenos el trabajo
+77|Su espacio, la tarea y cómo se mide el éxito.
+78|Visita técnica y plan
+79|Revisamos suelos, espacio, red y zonas de seguridad, y elegimos el robot adecuado.
+80|Despliegue con operador
+81|Un operador formado de Rentobots maneja el robot en el lugar, de principio a fin.
+82|Revisión y ampliación
+83|Revisamos lo que funcionó y planificamos la próxima reserva o un despliegue mayor.
+84|¿Tiene un trabajo para un robot? <0>Hablemos.</0>
+85|Contáctenos
+86|Ver modelos de robots
+87|Alquiler de robots humanoides para la empresa moderna. Flexible, escalable, totalmente autónomo.
+88|Síganos
+89|Modelos
+92|Robot de inspección
+93|Flota a medida
+94|Oficina de Bombay
+97|Oficina de Kozhikode
+100|© 2026 RENTOBOTS ROBOTICS PVT LTD — TODOS LOS DERECHOS RESERVADOS
+102|Explorar {{s.title}} →
+103|Elija cómo prefiere contactarnos. Respondemos en un día laborable.
+104|Su mensaje
+105|Copiar mensaje
+106|WeChat
+107|Copiar ID de WeChat
+108|Correo electrónico
+109|Escribir un correo
+110|Teléfono
+111|Llámenos
+112|Copiado
+113|Proyectos y casos de éxito en robótica | Rentobots
+114|Explore los proyectos robóticos de Rentobots, despliegues reales, experiencias en eventos y aplicaciones prácticas en distintas industrias.
+115|Explore proyectos y despliegues robóticos reales.
+116|Caso destacado
+117|Pachu caminando por un centro comercial con traje tradicional de Kerala
+118|Filtrar casos
+119|El robot humanoide Pachu corriendo los 5K del Maratón de Kovalam con camiseta y dorsal 5748
+120|El perro robot Kuttappan caminando por un centro comercial
+121|Espacio para foto
+122|Robot humanoide presentando un producto en el escenario mientras los fotógrafos toman fotos
+123|Estudiantes grabando a un robot humanoide y un perro robot en una feria tecnológica universitaria
+124|Historias desde <0>el evento.</0>
+125|Cómo marcas, centros comerciales, universidades y familias usaron a Pachu y Kuttappan para regalar a sus invitados un momento que grabaron, compartieron y comentaron.
+126|Destacado
+127|Centros comerciales y retail · Festivo
+128|Un paseo con traje de Kerala que detuvo a los compradores
+129|Pachu recorrió el centro comercial con un traje tradicional bordado a mano: saludó a familias, posó para selfies y convirtió un fin de semana festivo en el momento más grabado del edificio.
+130|Lugar
+131|Kochi
+132|Robot
+133|Pachu · Humanoide
+134|Leer la historia
+135|Todos los casos
+136|Todos (7)
+137|Centros comerciales y retail
+138|Corporativo
+139|Celebraciones
+140|Deportes y eventos
+141|Kovalam, Thiruvananthapuram
+142|El primer robot de la India que corre un maratón
+143|Pachu se alineó con los corredores del Maratón de Kovalam y completó el recorrido de 5K con la camiseta y el dorsal oficiales.
+144|Pachu recorrió el pasillo con un traje tradicional bordado a mano, saludando a familias y posando para selfies.
+145|Kuttappan convierte un espacio abierto en un punto de fotos
+146|Nuestro perro robot recorrió el espacio, hizo trucos a la orden y reunió a niños y padres allí donde se detenía.
+147|Kuttappan · Perro robot
+148|[Foto del evento]
+149|Hyderabad
+150|Dos robots, un aniversario de empresa
+151|Pachu y Kuttappan viajaron de Kerala a Hyderabad para una celebración anual de empresa de seis horas.
+152|Una presentación humanoide para un lanzamiento de producto
+153|Pachu subió al escenario para revelar el producto y se quedó para fotos con invitados y prensa.
+154|Una demostración humanoide en una feria tecnológica universitaria
+155|Los estudiantes conocieron de cerca un humanoide y un perro robot reales, seguido de una sesión de preguntas con nuestro equipo.
+156|Robots anfitriones para un banquete de boda
+157|Pachu recibió a los invitados en la entrada mientras Kuttappan entretenía a los niños toda la noche.
+158|Su evento podría ser <0>la próxima historia.</0>
+159|Prepare su reserva
+160|El encargo
+161|Lo que hicimos
+162|El resultado
+163|Aún no hay casos en esta categoría.
+164|Viaje de robótica y tecnología a China | Rentobots
+165|Explore la fabricación robótica, la innovación tecnológica y el ecosistema robótico de China con los viajes de Rentobots.
+166|Explore el ecosistema de fabricación robótica y tecnología de China.
+167|Viaje
+168|Robots humanoides boxeando en un ring en una feria de robótica en China, ante una gran multitud
+169|El viaje de un vistazo
+176|Intereses
+177|Itinerario
+178|Precio
+179|Preguntas frecuentes
+180|Reserve su plaza
+181|Viaje a fondo por la cadena de suministro robótica
+182|4 días · 3 noches · Shenzhen
+183|Adéntrese en la <0>cadena de suministro robótica de China.</0>
+184|Cuatro días en Shenzhen: un taller práctico de robótica, tiendas de experiencia 6S y 7S, laboratorios de aprendizaje por refuerzo y simulación, espacios de teleoperación y captura de movimiento, y una mini feria de proveedores, todo incluido.
+185|por persona · todo incluido
+186|Máx. 15 personas
+187|Grupo reducido en cada salida
+188|Ver el itinerario
+189|4 días, 3 noches
+190|Un viaje enfocado
+191|Solo Shenzhen
+192|La capital del hardware de China
+193|Taller de 1 día
+194|Práctica con robots reales
+195|Mini feria de proveedores
+196|Conozca a los proveedores directamente
+197|Todo incluido
+198|Lo que vivirá
+199|Cinco formas de entrar. <0>Una ciudad.</0>
+200|Shenzhen es el corazón de la cadena de suministro robótica mundial. Este viaje le lleva a los talleres, laboratorios y proveedores que la hacen posible.
+201|Taller práctico de 1 día
+202|Un día completo trabajando con robots reales junto a ingenieros.
+203|Experiencia 6S y 7S
+204|Visite tiendas de experiencia robótica 6S y 7S: ventas, servicio, repuestos y demostraciones bajo un mismo techo.
+205|Aprendizaje por refuerzo y simulación
+206|Vea cómo se entrenan los robots en simulación antes de dar un paso.
+207|Teleoperación, mocap y captura de datos
+208|Espacios donde el movimiento humano se convierte en movimiento robótico y datos de entrenamiento.
+209|Conozca a fabricantes de motores, sensores, baterías y robots completos en un solo lugar.
+210|Para quién es
+211|Emprendedores e inversores
+212|Distribuidores de robótica
+213|Empresas de eventos y alquiler
+214|Universidades y docentes
+215|Fundadores tecnológicos
+216|Fabricantes e importadores
+217|Cuatro días. <0>Todo en Shenzhen.</0>
+218|Un plan claro día a día: un día de taller, un día en los espacios y tiendas, y un día en la feria de proveedores.
+219|Día 1
+220|Shenzhen
+221|Llegada a Shenzhen
+222|<0></0>Recogida en el aeropuerto y registro en el hotel
+223|<0></0>Reunión informativa con el equipo de Rentobots
+224|<0></0>Cena de bienvenida
+225|Día 2
+226|Taller práctico de robótica
+227|<0></0>Taller de un día completo con robots humanoides y cuadrúpedos reales
+228|<0></0>Espacio de aprendizaje por refuerzo y simulación
+229|<0></0>Preguntas y respuestas con ingenieros de robótica
+230|Día 3
+231|Espacios de trabajo y tiendas de experiencia
+232|<0></0>Espacio de teleoperación, captura de movimiento y captura de datos
+233|<0></0>Tiendas de experiencia robótica 6S y 7S
+234|<0></0>Tarde en los mercados electrónicos de Huaqiangbei
+235|Día 4
+236|Mini feria de proveedores y regreso
+237|<0></0>Mini feria de proveedores: motores, sensores, baterías y robots
+238|<0></0>Reuniones individuales con proveedores
+239|<0></0>Traslado al aeropuerto y vuelo de regreso
+240|El itinerario es orientativo. Las visitas se confirman para cada grupo y pueden cambiar según la disponibilidad de los socios.
+241|Nuestros socios en China
+242|Conozca a las empresas <0>que construyen el futuro.</0>
+243|Rentobots colabora con empresas líderes de robótica en China. Los grupos visitan sus instalaciones, ven sus robots más recientes y conocen a sus equipos.
+244|Oportunidades de negocio
+245|Venga por los robots. <0>Váyase con un plan.</0>
+246|Distribución y concesión
+247|Represente marcas de robótica en su país o región.
+248|Abastecimiento para su empresa
+249|Compre robots y componentes directamente a los fabricantes.
+250|Negocio de alquiler de robots
+251|Cree una flota de alquiler para eventos, centros comerciales y campus.
+252|Educación y laboratorios
+253|Equipe universidades y colegios con plataformas robóticas reales.
+254|Alianzas tecnológicas y de IA
+255|Desarrolle software, IA y servicios sobre nuevos robots.
+256|Precio del viaje
+257|Duración
+258|4 días · 3 noches
+259|Tamaño del grupo
+260|Próxima salida
+261|[Fechas]
+262|Qué incluye
+263|Un precio. <0>Sin sorpresas.</0>
+264|<0/>Vuelos internacionales de ida y vuelta
+265|<0/>3 noches de hotel
+266|<0/>Comidas diarias, con opciones vegetarianas
+267|<0/>Todos los traslados dentro de Shenzhen
+268|<0/>Recogidas y traslados al aeropuerto
+269|<0/>Asistencia con el visado chino
+270|<0/>Taller práctico de robótica de 1 día
+271|<0/>Todas las visitas a espacios y tiendas de experiencia
+272|<0/>Mini feria de proveedores
+273|<0/>Guía e intérprete de Rentobots
+274|No incluido
+275|Compras y gastos personales · Compra de robots o productos · Noches extra o cambios de itinerario
+276|Solo 15 plazas. <0>Pregúntenos hoy.</0>
+277|Envíenos sus datos y nuestro equipo le responderá con las próximas fechas, el proceso de reserva y respuestas a sus preguntas.
+278|¿Prefiere hablar?
+279|Llame o escriba por WeChat
+280|Nombre completo
+281|País
+282|Ciudad
+283|Número de viajeros
+284|¿Qué le interesa más?
+285|Distribución
+286|Compra de robots
+287|Negocio de alquiler
+288|Solo explorar
+289|<0/>Enviar consulta
+290|Consultar no requiere pago.
+291|Bueno saber.
+292|¿Quién dirige el viaje?<0>+</0>
+293|Un guía experimentado de Rentobots acompaña al grupo durante todo el viaje, con un intérprete para las visitas a empresas y reuniones de negocios.
+294|¿Necesito hablar chino?<0>+</0>
+295|No. La interpretación está incluida en visitas y reuniones, y nuestro equipo se encarga de toda la logística local.
+296|¿El visado está incluido?<0>+</0>
+297|Le ayudamos con el proceso y los documentos del visado chino. Nuestro equipo confirmará los requisitos para su nacionalidad cuando nos consulte.
+298|¿De qué tamaño es el grupo?<0>+</0>
+299|Un máximo de 15 personas por grupo, para que cada taller y visita sea práctico.

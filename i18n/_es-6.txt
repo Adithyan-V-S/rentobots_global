@@ -1,0 +1,256 @@
+1480|<0>Para particulares</0> <1/>
+1481|Estudiantes y profesionales
+1482|Fórmese en la práctica con robots reales y obtenga la credencial de Operador de robots certificado por Rentobots.
+1483|Ver formación de operadores →
+1484|Con qué se forma
+1485|Pachu · Unitree G1 EDU
+1486|Kuttappan · Unitree Go2 Pro
+1487|Brazo robótico y pinza
+1489|LLM
+1491|Para universidades · Programa Industria–Instituto
+1492|Empiece con un día. <0>Crezca hasta un laboratorio.</0>
+1493|Cinco programas, un camino. Cada paso se apoya en el anterior, para que su campus empiece en pequeño y profundice cada año.
+1494|Un humanoide en vivo en el escenario de su campus: la forma más rápida de despertar interés en todos los departamentos.
+1495|Ver programas →
+1496|Aprender
+1497|Inicio recomendado
+1498|Nuestro programa estrella: seis sesiones estructuradas, de la arquitectura del robot a la programación y la IA.
+1499|1 día
+1500|Trabajo técnico más profundo para estudiantes que quieren construir: arquitectura, software e integración de IA.
+1501|Robots desplegados en el campus para un programa de cinco fases basado en casos reales.
+1502|Un laboratorio de robótica de marca compartida todo el año, con hardware, formación y eventos estrella periódicos.
+1503|<0>¿No sabe por dónde empezar?</0> Llevaremos a Pachu para una breve presentación con su profesorado y dirección, y le recomendaremos el programa adecuado para sus departamentos y el tamaño del grupo.
+1504|Solicitar una propuesta para el campus
+1505|Para estudiantes y profesionales
+1506|Operador de robots <0>certificado.</0>
+1507|Cada robot en un lanzamiento, feria o campus tiene detrás un operador formado. Este taller de 3 días en grupos reducidos enseña ese trabajo con hardware real: el mismo humanoide y perro robot que desplegamos en eventos.
+1508|3 días, práctico
+1509|Grupo
+1510|<0>15</0> plazas
+1511|Próximo grupo
+1512|Sin confirmar
+1513|Registrar interés
+1514|Abierto a estudiantes de ingeniería, titulados, profesionales de eventos y cualquier persona que quiera trabajar en serio con robots.
+1515|El itinerario de aprendizaje de Rentobots
+1516|Del primer vistazo al <0>primer empleo.</0>
+1517|Cada programa conecta con el siguiente, así que un estudiante que conoce a Pachu en el campus tiene un camino claro hacia el trabajo real en robótica.
+1518|Paso 1
+1519|Experiencia en el campus
+1520|Conozca un humanoide real y vea lo que puede hacer la robótica.
+1521|Paso 2
+1522|Taller técnico
+1523|Aprenda la arquitectura, el software y la IA que hay detrás.
+1524|Paso 3
+1525|Operador certificado
+1526|Obtenga una credencial práctica con robots reales.
+1527|Paso 4
+1528|Formación avanzada
+1529|Profundice en IA, ROS 2, simulación y desarrollo.
+1530|Paso 5
+1531|Itinerario de talento
+1532|Proyectos, prácticas y oportunidades laborales.
+1533|Por qué robots reales
+1534|Una máquina. Todas las disciplinas de ingeniería.
+1535|La IA, el software, la electrónica y la mecánica suelen enseñarse como asignaturas separadas. Un humanoide las une en un sistema funcional que los estudiantes pueden ver, cuestionar y programar.
+1536|Aula típica
+1537|Con Rentobots
+1538|Vídeos y diapositivas
+1539|Un humanoide real en el aula
+1540|Solo teoría
+1541|IA y programación de movimiento en vivo
+1542|Asignaturas separadas
+1543|Ingeniería integrada en un solo sistema
+1544|Kits de aficionado
+1545|Plataformas y contexto industriales
+1546|Pensado para estos departamentos
+1547|Preguntas frecuentes sobre los programas
+1548|¿Los estudiantes manejan el robot ellos mismos?<0>+</0>
+1549|Pachu siempre está bajo la supervisión de operadores formados de Rentobots. Los estudiantes programan e interactúan con el robot solo en ejercicios supervisados. En el taller de Operador de robots certificado es donde los participantes aprenden a manejar robots en la práctica.
+1550|¿Con qué programa debería empezar nuestra universidad?<0>+</0>
+1551|La mayoría de las instituciones empiezan con la Inmersión en robótica humanoide de 1 día. Si prefiere primero un momento de lanzamiento para todo el campus, empiece con la Experiencia en el campus de 3 horas. Podemos recomendarle la mejor opción tras una breve presentación con su profesorado.
+1552|¿Los participantes reciben un certificado?<0>+</0>
+1553|Sí. La Inmersión, el Taller para desarrolladores y el Programa semestral incluyen certificados de participación. El taller de operadores termina con una evaluación escrita y práctica para la credencial de Operador de robots certificado.
+1554|¿Dónde imparten los programas?<0>+</0>
+1555|Tenemos sede en Kozhikode e impartimos programas en Kerala, Tamil Nadu, Bangalore y Hyderabad, y en otros lugares de la India bajo petición. El viaje y la logística del robot fuera de nuestra zona se presupuestan aparte.
+1556|¿Qué debe aportar la institución?<0>+</0>
+1557|Un espacio interior con una zona de demostración controlada, suministro eléctrico fiable, Wi-Fi, un proyector o pantalla LED, un sistema de sonido, mesas para las sesiones técnicas y un profesor coordinador.
+1558|¿Cómo se decide el precio?<0>+</0>
+1559|Cada propuesta se adapta al programa, el número de participantes, la ubicación y la personalización. Escríbanos y le enviaremos una propuesta para su institución.
+1560|Lleve a Pachu a <0>su campus.</0>
+1561|Los detalles completos, horarios e inscripciones están en nuestro sitio de programas.
+1562|Robots humanoides y perros robot | Rentobots
+1563|Explore robots humanoides, robots cuadrúpedos y plataformas robóticas avanzadas disponibles en Rentobots para eventos, demostraciones y aplicaciones de negocio.
+1564|Explore nuestros modelos de robots humanoides y cuadrúpedos.
+1565|Ir a un robot
+1566|Conozca al <0>equipo de Rentobots.</0>
+1567|Un humanoide y dos cuadrúpedos, cada uno con un operador formado. Compare lo que hacen, dónde destacan y cuánto cuestan.
+1568|D1 · Cuadrúpedo
+1569|Comparar todos
+1570|Humanoide · Unitree G1 EDU
+1571|Nuestra estrella humanoide. Pachu recibe a los invitados, entra en escena, copresenta con su presentador y posa en cada foto: con traje, con vestimenta tradicional o con los colores de su marca.
+1572|Qué hace Pachu
+1573|<0></0>Recibe a los invitados
+1574|<0></0>Entradas en escena y presentaciones
+1575|<0></0>Copresenta con su presentador
+1576|<0></0>Momentos de foto
+1577|<0></0>Baile y actuación
+1578|<0></0>Demostración robótica y preguntas
+1579|<0>Ideal para</0> lanzamientos de producto, eventos corporativos, bodas, ferias tecnológicas universitarias e inauguraciones.
+1580|Reservar a Pachu
+1581|Perro robot · Unitree Go2 Pro
+1582|El que atrae al público. Kuttappan recorre la sala, hace trucos y convierte cada stand, fiesta y banquete en un punto de fotos, solo o caminando junto a Pachu.
+1583|Qué hace Kuttappan
+1584|<0></0>Recorre la sala del evento
+1585|<0></0>Trucos y poses
+1586|<0></0>Punto de fotos para los invitados
+1587|<0></0>Camina con Pachu
+1588|<0>Ideal para</0> ferias y stands, fiestas de cumpleaños, banquetes y activaciones en centros comerciales.
+1589|Reservar a Kuttappan
+1590|Cuadrúpedo · [Modelo]
+1591|Nuevo
+1592|[Breve descripción de D1: qué es y el momento que crea en un evento.]
+1593|Qué hace D1
+1594|<0></0>[Capacidad 1]
+1595|<0></0>[Capacidad 2]
+1596|<0></0>[Capacidad 3]
+1597|<0></0>[Capacidad 4]
+1598|<0>Ideal para</0> [tipos de evento].
+1599|Reservar D1
+1600|Ver detalles <0>→</0>
+1601|Robot de inspección · Cuadrúpedo D1
+1602|Recorre la ruta de su planta con un operador formado de Rentobots, registra en cámara cada manómetro, válvula, panel y puerta cortafuegos, señala lo que parece anómalo y le entrega un informe el mismo día.
+1603|Qué hace el Robot de inspección
+1604|<0></0>Lee paneles, manómetros, pilotos y posiciones de válvulas
+1605|<0></0>Rondas de seguridad: puertas cortafuegos, extintores, salidas
+1606|<0></0>Controles de EPI en zonas señalizadas
+1607|<0></0>Controles térmicos con la cámara térmica
+1608|<0></0>Patrullas nocturnas con vídeo en directo al operador
+1609|<0>Ideal para</0> fábricas, almacenes, instalaciones energéticas y obras.
+1610|Reservar el Robot de inspección
+1611|Lado a lado
+1612|¿Qué robot se ajusta a sus necesidades?
+1613|Tipo
+1614|Modelo
+1615|Mejor momento
+1617|Entradas en escena, presentación, revelaciones
+1618|Recorrer la sala, trucos, puntos de fotos
+1619|[Modelo]
+1620|[Mejor momento]
+1621|Rondas diarias de inspección en planta
+1622|Cada reserva incluye un operador formado de Rentobots. El transporte y el alojamiento se cobran según el coste real.
+1623|¿Ya eligió su robot? <0>Reservémoslo.</0>
+1624|Servicios y soluciones robóticas en la India | Rentobots
+1625|Explore los servicios robóticos de Rentobots: despliegue de robots, experiencias para eventos, demostraciones, soluciones robóticas y colaboraciones de negocio.
+1626|Servicios robóticos | Rentobots
+1627|Descubra los servicios y soluciones robóticas de Rentobots.
+1628|Pachu actuando con vestimenta tradicional
+1629|El perro robot Kuttappan bajo el control del operador
+1630|Todo lo que necesitan los robots, <0>de un solo equipo.</0>
+1631|Además del alquiler y la formación, Rentobots repara robots, captura movimiento, crea conjuntos de datos, desarrolla IA para robots y realiza I+D a medida, con los mismos robots y operadores que desplegamos cada semana.
+1632|Reparación y mantenimiento de robots
+1633|Mantenga sus robots en marcha.
+1634|Vea la industria robótica donde se construye.
+1635|Captura de movimiento
+1636|Movimiento humano, interpretado por robots.
+1637|Conjuntos de datos del mundo real
+1638|Datos de entrenamiento de robots reales, en lugares reales.
+1639|Teleoperación
+1640|Control experto, desde cualquier lugar.
+1641|Desarrollo de LLM
+1642|Dé a su robot una voz y un cerebro.
+1643|Investigación y desarrollo
+1644|De la idea al prototipo funcional.
+1645|Servicio 01
+1646|Diagnóstico, reparación y mantenimiento preventivo para robots humanoides y cuadrúpedos, del equipo que maneja sus propios robots en eventos cada semana.
+1647|Ideal para
+1648|Propietarios de robots
+1649|Universidades y laboratorios
+1650|Empresas de eventos
+1651|Equipos de investigación
+1652|Consultar sobre reparación y mantenimiento de robots
+1653|<0></0>Diagnóstico y resolución de averías
+1654|<0></0>Reparación de hardware y sustitución de piezas
+1655|<0></0>Revisiones de batería, articulaciones y actuadores
+1656|<0></0>Actualizaciones de firmware y software
+1657|<0></0>Planes de mantenimiento preventivo
+1658|Servicio 02
+1659|Un viaje de negocios guiado por el ecosistema robótico de China (empresas, fábricas y ferias), planificado y dirigido por Rentobots con nuestro equipo en China.
+1660|Emprendedores
+1661|Distribuidores y compradores
+1662|Universidades y profesorado
+1663|Startups de robótica
+1664|Consultar sobre el Viaje a China de Rentobots
+1665|Ver el viaje completo →
+1666|<0></0>Visitas a empresas y fábricas de robótica
+1667|<0></0>Ferias y salas de exposición de robótica
+1668|<0></0>Reuniones con proveedores y fabricantes
+1669|<0></0>Planificación del viaje y coordinación local
+1670|<0></0>Apoyo lingüístico sobre el terreno
+1671|Servicio 03
+1672|Capturamos el movimiento humano y lo convertimos en movimiento robótico: bailes, gestos y rutinas escénicas a medida para robots humanoides, como la actuación de Robo Maveli que se hizo viral este Onam.
+1673|Marcas y agencias
+1674|Productores de eventos
+1675|Cineastas y creadores de contenido
+1676|Investigadores en robótica
+1677|Consultar sobre captura de movimiento
+1678|<0></0>Sesiones de captura de movimiento
+1679|<0></0>Adaptación del movimiento a robots humanoides
+1680|<0></0>Rutinas de baile y gestos a medida
+1681|<0></0>Coreografías de marca para eventos y campañas
+1682|<0></0>Datos de movimiento para investigación y entrenamiento
+1683|Servicio 04
+1684|Recogemos datos de robots en entornos reales (centros comerciales, campus, recintos y lugares de trabajo) para que los equipos de IA y robótica entrenen y prueben más allá de la simulación.
+1685|Empresas de IA y robótica
+1686|Universidades y laboratorios de investigación
+1687|Startups que crean modelos para robots
+1688|Consultar sobre conjuntos de datos del mundo real
+1689|<0></0>Recogida de datos de sensores y cámaras de robots
+1690|<0></0>Conjuntos de datos de locomoción, navegación y percepción
+1691|<0></0>Demostraciones de manipulación y teleoperación
+1692|<0></0>Conjuntos de datos documentados y estructurados
+1693|<0></0>Recogida a medida según sus especificaciones
+1694|Servicio 05
+1695|Operadores expertos y equipos de teleoperación que permiten a los robots trabajar donde la autonomía total aún no está lista: desde eventos en vivo hasta inspección y captura de datos de demostración.
+1696|Eventos y activaciones de marca
+1697|Inspección y zonas peligrosas
+1698|Equipos de aprendizaje robótico
+1699|Consultar sobre teleoperación
+1700|<0></0>Operadores de robots formados
+1701|<0></0>Instalación e integración de teleoperación
+1702|<0></0>Apariciones de robots por control remoto
+1703|<0></0>Captura de datos de demostración humana
+1704|<0></0>Procedimientos de operación con la seguridad primero
+1705|Servicio 06
+1706|IA conversacional para robots y quioscos: grandes modelos de lenguaje conectados a la voz, la visión y su propio conocimiento, para que los robots respondan preguntas y actúen en consecuencia.
+1707|Recepciones y mostradores
+1708|Comercios y salas de exposición
+1709|Campus y museos
+1710|Desarrolladores de robots
+1711|Consultar sobre desarrollo de LLM
+1712|<0></0>Bases de conocimiento a medida para su marca o campus
+1713|<0></0>Interacción por voz multilingüe
+1714|<0></0>Reconocimiento de voz y texto a voz
+1715|<0></0>Diseño de la personalidad y la conversación del robot
+1716|<0></0>Integración de IA a acción con los comportamientos del robot
+1717|Servicio 07
+1718|I+D robótica a medida para empresas e instituciones: definimos el problema, construimos el prototipo y lo integramos con plataformas robóticas reales.
+1719|Fabricantes
+1720|Logística y comercio
+1721|Salud y laboratorios
+1722|Universidades
+1723|Consultar sobre investigación y desarrollo
+1724|<0></0>Estudios de viabilidad y pruebas de concepto
+1725|<0></0>Aplicaciones e integración robóticas a medida
+1726|<0></0>Trabajo en percepción, manipulación y locomoción
+1727|<0></0>Casos prácticos de la industria
+1728|<0></0>Colaboraciones entre universidad e industria
+1729|Cómo trabajamos
+1730|Un proceso sencillo para cada servicio.
+1731|Cuéntenos la necesidad
+1732|Sus robots, su objetivo y sus plazos.
+1733|Alcance y propuesta
+1734|Definimos el trabajo, los entregables y el calendario.
+1735|Entrega
+1736|Nuestro equipo hace el trabajo y le mantiene informado.
+1737|Seguimiento, mantenimiento y la siguiente fase cuando esté listo.
+1738|¿Tiene un problema robótico? <0>Resolvámoslo.</0>

@@ -1,0 +1,210 @@
+3|Des robots sur la ligne, jour et nuit.
+4|Les équipes de production utilisent des robots pour les tâches répétitives, précises ou pénibles : les lignes tournent à chaque poste et les défauts sont détectés avant l'expédition.
+5|Aide aux lignes d'assemblage et manutention de pièces
+6|Soudure de précision et tâches répétables
+7|Contrôle qualité visuel
+8|Postes en continu sans fatigue
+9|Régularité
+10|La même qualité à chaque poste
+11|Sécurité
+12|Les robots prennent les tâches à risque
+13|Disponibilité
+14|Des lignes qui tournent 24 h/24
+15|Plateforme humanoïde · flotte sur mesure
+16|Pilote sur demande
+17|Parler d'un pilote en usine
+18|Accueille les invités à l'entrée
+19|Entrées sur scène, dévoilements et coupures de ruban
+20|Moments photo et danses
+21|Attire la foule sur les stands et dans les centres commerciaux
+24|Plus de débit, moins de goulets d'étranglement.
+25|Dans les entrepôts et centres de distribution, les robots se chargent des déplacements, du transport et du tri : les commandes avancent plus vite et les équipes se concentrent sur ce qui demande des humains.
+26|Préparation de commandes et transport en entrepôt
+27|Aide au tri et à l'emballage
+28|Livraison du dernier kilomètre
+29|Patrouilles d'inventaire sur de grandes surfaces
+30|Les commandes avancent plus vite
+31|Montée en charge
+32|Renfort en haute saison
+33|Concentration
+34|Les équipes font le travail qualifié
+35|Plateformes quadrupèdes et humanoïdes · flotte sur mesure
+36|Parler d'un pilote en entrepôt
+38|Aller là où les humains ne devraient pas avoir à aller.
+39|Les laboratoires et équipes de terrain utilisent les robots comme plateforme d'essai et comme moyen plus sûr d'atteindre des lieux dangereux ou isolés : ils collectent des données et manipulent des matières sans exposer personne.
+40|Plateforme de R&D et d'essais robotiques
+41|Manipulation de matières dangereuses
+42|Collecte de données sur sites isolés
+43|Inspection de zones difficiles d'accès
+44|Éloigne les personnes du danger
+45|Portée
+46|Terrains isolés et accidentés
+47|Données
+48|Collecte terrain reproductible
+49|Plateformes quadrupèdes et humanoïdes
+50|Parler d'un projet de recherche
+52|Une paire de mains en plus dans le service.
+53|Hôpitaux et cliniques utilisent des robots pour aider le personnel dans les tournées et l'assistance, libérant infirmiers et brancardiers pour passer plus de temps avec les patients.
+54|Assistance et orientation des patients
+55|Livraison de médicaments et de fournitures
+56|Aide à la désinfection
+57|Accueil et orientation
+58|Temps
+59|Plus de temps du personnel pour les patients
+60|Hygiène
+61|Moins de points de contact
+62|Fiable
+63|Tournées de routine, à l'heure
+64|Parler d'un pilote en santé
+67|De vrais robots en classe.
+68|Les étudiants apprennent mieux la robotique sur du vrai matériel. Nous amenons Pachu et Kuttappan dans les écoles et universités pour des démos et ateliers, et nous nous associons aux établissements via notre programme Industrie–Établissement.
+69|Démos en direct d'humanoïde et de chien robot
+70|Atelier pratique de robotique
+71|Tête d'affiche des salons technologiques
+72|Programme Industrie–Établissement pour les universités
+73|Apprendre sur du vrai matériel
+74|Inspirant
+75|Suscite l'intérêt pour les STEM
+76|Prêts pour l'emploi
+77|Compétences liées à l'industrie
+78|Planifier une visite de campus
+96|Le marathon de Kovalam, organisé par Young Indians (Yi) Trivandrum, voulait un moment de course dont coureurs et spectateurs se souviendraient.
+98|Pachu a couru le 5 km avec le maillot officiel et le dossard 5748, aux côtés des coureurs sur le parcours, avec nos opérateurs à proximité tout du long.
+102|Le centre commercial voulait une attraction festive qui pousse les clients à s'arrêter, filmer et partager, sans construire de scène.
+103|Nous avons habillé Pachu d'un costume traditionnel, prévu un parcours dans la zone la plus fréquentée de la galerie et gardé un opérateur sur place pour gérer une zone sécurisée pour les visiteurs.
+105|Les organisateurs voulaient retenir les familles plus longtemps autour de l'espace d'animation.
+106|Kuttappan a parcouru une zone balisée, fait des tours sur commande et s'est arrêté pour les photos, guidé par notre opérateur au milieu de la foule.
+110|L'entreprise voulait les deux robots à sa journée annuelle pour accueillir le personnel et animer la soirée.
+111|Pachu a accueilli les employés à l'entrée et fait une apparition sur scène, tandis que Kuttappan circulait entre les tables. Notre équipe a voyagé avec les robots et assuré les six heures sur place.
+113|La marque voulait un moment de lancement qui se démarque en photo et sur les réseaux sociaux.
+114|Nous avons scénarisé l'entrée et le dévoilement de Pachu avec le présentateur, puis l'avons installé dans un coin photo pour le reste de la soirée.
+116|L'université voulait une tête d'affiche pour son salon technologique qui apprenne aussi quelque chose de concret aux étudiants.
+117|Démos en direct de Pachu et Kuttappan, explication du pilotage des robots et séance de questions ouverte : une introduction à notre programme Industrie–Établissement.
+120|La famille voulait un accueil mémorable pour ses invités, et des photos à la hauteur.
+122|Fermer l'histoire
+154|Saisissez une date valide.
+155|Cette date est déjà passée. Choisissez aujourd'hui ou une date ultérieure.
+156|Choisissez une date dans les 2 prochaines années.
+174|Aucun pour l'instant
+191|Photo
+194|Afficher
+200|faites glisser l'image
+210|Tableau de commande P1
+211|Tous les voyants normaux
+212|Voyant d'alarme allumé
+214|Collecteur de pression PT-04
+215|6,8 bar · dans la plage
+216|9,4 bar · élevée
+217|Vanne V-13
+218|Fermée · comme prévu
+219|Ouverte · devrait être fermée
+220|Moteur M3 (thermique)
+221|54 °C · normal
+222|71 °C · chaud
+224|Porte coupe-feu B2
+225|Fermée
+226|Maintenue ouverte
+228|Extincteur E4
+229|Présent · étiquette valide
+230|Absent de son support
+232|Allée 7
+233|Déversement au sol
+239|Salle de contrôle
+240|Chaufferie
+241|Local moteurs
+242|Magasin · Bâtiment B
+261|Choisissez au moins un point de contrôle
+262|En cours…
+264|En attente
+265|Relancer
+266|Lecture des tableaux
+267|Lit les tableaux devant lesquels passe votre équipe.
+268|Le robot s'arrête face à chaque tableau de commande et manomètre de l'itinéraire. L'opérateur valide chaque capture : les mesures sont enregistrées avec une photo, pas à vue d'œil.
+269|Manomètres analogiques et afficheurs numériques
+270|Voyants et états d'alarme
+271|Positions des vannes par rapport à l'état attendu
+272|PT-04 indique 6,8 bar. Attendu entre 6 et 7. Enregistré avec photo.
+273|Ronde de sécurité
+274|Suit la check-list de sécurité, à chaque fois.
+275|Portes coupe-feu, extincteurs, rince-œil et issues bloquées sont contrôlés dans le même ordre à chaque ronde, pour que rien ne soit oublié lors d'un poste chargé.
+276|Portes coupe-feu ouvertes ou fermées
+277|Extincteurs présents et étiquetés
+278|Issues et allées dégagées
+279|La porte coupe-feu B2 est maintenue ouverte. Équipe alertée.
+280|Contrôle des EPI
+281|Voit qui est dans la zone, et ce qu'il porte.
+282|Dans les zones balisées, le robot filme casques, gilets et lunettes. Votre responsable sécurité décide de la suite.
+283|Casques et gilets haute visibilité
+284|Entrées en zone réglementée
+285|Archives photo pour les audits
+286|Deux personnes dans la chaufferie. Une sans casque.
+287|Contrôle thermique
+288|Repère le moteur qui chauffe.
+289|Avec la caméra thermique installée, le robot capture des images thermiques des moteurs, tableaux et raccords, pour que les points chauds apparaissent avant la panne.
+290|Moteurs, roulements et pompes
+291|Tableaux électriques et raccords de câbles
+292|Comparaison avant / après
+293|Moteur M3 à 71 °C. Dernière ronde : 54 °C.
+294|Patrouille de nuit
+295|Continue de marcher après la fin du poste.
+296|Pendant les arrêts, les postes de nuit et les jours fériés, le robot effectue des patrouilles tandis que l'opérateur suit la vidéo en direct depuis un point sûr.
+297|Périmètre et magasins
+298|Fuites, déversements et fumée
+299|Vidéo en direct vers l'opérateur
+300|Déversement près de l'allée 7. Photo envoyée au superviseur.
+301|Alertes à l'équipe
+302|Les constats urgents partent immédiatement.
+303|Tout ce qui est signalé pendant la ronde est transmis à la personne désignée, avec photo et localisation, pendant que la ronde continue.
+304|WeChat ou appel à votre contact
+305|Photo et localisation à chaque alerte
+306|Liste d'escalade convenue
+307|Alerte : vanne V-13 ouverte, devrait être fermée.
+308|Chaque ronde se termine par un rapport.
+309|Vous recevez un rapport clair après chaque ronde : chaque point de contrôle, son état, les photos et ce qui a été signalé. Facile à archiver pour les audits.
+310|Rapport PDF avec photos
+311|Tableur de toutes les mesures
+312|Enregistrement vidéo sur demande
+313|15 contrôles · 12 OK · 3 signalés.
+323|Usines et sites de production
+324|Rondes quotidiennes des tableaux, vannes et machines.
+325|Usines chimiques, agroalimentaires et de caoutchouc
+326|Contrôles lors des arrêts et grands arrêts
+328|Énergie et services publics
+329|Salles de pompes, postes électriques et locaux techniques.
+330|Contrôles thermiques des équipements
+331|Sites isolés et difficiles à pourvoir en personnel
+333|Portes coupe-feu, extincteurs et allées.
+334|Patrouilles de nuit et jours fériés
+335|Contrôles des déversements et obstructions
+337|Chantiers de construction
+338|Tournées EPI, sécurité et avancement.
+339|Contrôles casques et gilets
+340|Journal photo pour les rapports de chantier
+345|Journée pilote
+346|Voyez le robot parcourir votre propre itinéraire avant de vous engager.
+347|Un site, un itinéraire
+348|Opérateur et installation inclus
+349|Exemple de rapport de ronde
+350|Hebdomadaire
+351|Pour les arrêts, audits et projets courts.
+352|Rondes quotidiennes sur itinéraires convenus
+353|Option patrouille de nuit
+354|Rapports quotidiens
+356|Mensuel
+357|Des rondes régulières sans augmenter les effectifs.
+358|Calendrier fixe de rondes
+359|Itinéraires mis à jour selon l'évolution du site
+360|Synthèse mensuelle
+363|Le robot fonctionne-t-il seul ?
+364|Il suit l'itinéraire convenu et un opérateur Rentobots formé reste sur place à chaque réservation pour superviser le robot et valider chaque capture. Vous n'avez jamais à le piloter.
+365|De quoi avez-vous besoin sur notre site ?
+366|Une visite avec votre équipe sécurité pour fixer l'itinéraire et les points de contrôle, un endroit sûr pour garer et recharger le robot, et le nom de la personne qui recevra les alertes.
+367|Peut-il gérer les escaliers et l'extérieur ?
+368|Il marche sur sols irréguliers, rampes et escaliers. Nous vérifions votre itinéraire lors de la journée pilote et vous prévenons d'avance si une partie demande un autre plan.
+369|Qui conserve les photos et données ?
+370|Vos rapports de ronde, photos et vidéos vous sont remis. Nous ne partageons les données de votre site avec personne.
+371|Où intervenez-vous ?
+372|Nous sommes basés à Kozhikode, au Kerala, avec une équipe à Hyderabad, et nous nous déplaçons dans toute l'Inde.
+381|Non décidé
+399|Affichage de tout
+400|Afficher

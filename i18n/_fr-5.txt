@@ -1,0 +1,271 @@
+1200|Expérience, interaction et innovation en une journée.
+1201|Autres programmes
+1202|<0>02</0>Immersion en robotique humanoïde
+1203|<0>03</0>Atelier développeur humanoïde
+1204|<0>04</0>Programme de développement semestriel
+1205|<0>05</0>Partenaire laboratoire de robotique
+1206|<0>06</0>Opérateur de robots certifié
+1207|Comparer tous les programmes →
+1208|Amenez ce programme <0>sur votre campus.</0>
+1209|Chaque proposition est adaptée au nombre de participants, au lieu et aux objectifs. Les déplacements et la logistique du robot hors de notre zone d'activité sont chiffrés à part.
+1210|Ateliers robotique pour développeurs | Rentobots
+1211|Découvrez des ateliers pratiques de robotique pour développeurs, axés sur les technologies robotiques, l'apprentissage concret et le développement en conditions réelles.
+1212|Apprenez la robotique dans des ateliers pratiques pour développeurs.
+1213|Robot utilisé dans l'Atelier développeur humanoïde
+1214|Atelier développeur humanoïde
+1215|Construire
+1216|Trois jours. Un prototype fonctionnel.
+1217|Pour les étudiants qui veulent construire, pas seulement regarder. Trois jours de travail technique approfondi sur l'architecture humanoïde, le logiciel robotique et l'intégration de l'IA, avec de la pratique sur l'humanoïde et le chien robot, jusqu'à un prototype d'équipe.
+1218|3 jours
+1219|20 à 40 étudiants
+1220|Certificat
+1221|Plateforme
+1223|Architecture et fonctionnement de l'humanoïde
+1224|Présentation du matériel G1, degrés de liberté, capteurs, actionneurs, sécurité, modes de fonctionnement et démonstration pratique.
+1225|SDK, programmation et développement de mouvements
+1226|Environnement de développement, notions de SDK et d'API, communication avec le robot, commandes de mouvement, accès aux données et flux de programmation.
+1227|Labo IA, recherche et prototypage
+1228|Perception et intégration de l'IA, flux d'apprentissage par renforcement, pistes de recherche, puis construction et revue du prototype d'équipe.
+1229|Pratique
+1230|Deux robots, du vrai matériel.
+1231|Humanoïde · Pachu
+1232|Architecture, modes de fonctionnement, SDK et développement de mouvements sur l'Unitree G1 EDU.
+1233|Quadrupède · Kuttappan
+1234|Expériences pratiques de locomotion, navigation et SDK sur l'Unitree Go2 Pro.
+1235|Prototype d'équipe
+1236|Chaque équipe applique ce qu'elle a appris à un prototype fonctionnel et le présente le dernier jour.
+1237|Idéal pour les étudiants prêts à coder.
+1238|Idéal après l'Immersion ou pour les étudiants de dernière année et de master.
+1239|<0></0>Un prototype d'équipe fonctionnel
+1240|<0></0>Une expérience pratique des SDK, API et commandes de mouvement robotiques
+1241|<0></0>Une initiation à l'intégration de l'IA et aux flux d'apprentissage par renforcement
+1242|<0></0>Certificats de participation
+1243|Programme de développement semestriel →
+1244|Du premier démarrage à la démo finale.
+1245|<0>01</0>Expérience campus
+1246|Visiter le site des programmes ↗
+1247|Immersion en robotique humanoïde | Rentobots
+1248|Vivez la robotique humanoïde grâce à un apprentissage immersif, des démonstrations pratiques et une interaction directe avec des robots humanoïdes avancés.
+1249|Immersion en robotique humanoïde | Rentobots
+1250|Vivez un apprentissage immersif de la robotique humanoïde avec Rentobots.
+1251|Robot utilisé dans le programme Immersion en robotique humanoïde
+1252|Immersion en robotique humanoïde
+1253|Apprendre · Point de départ recommandé
+1254|Notre programme phare. Six sessions structurées emmènent les étudiants de la découverte d'un humanoïde qui marche à sa programmation et à sa conception comme solution concrète. Pensé comme une expérience d'apprentissage industrielle, pas comme un spectacle de robots.
+1255|1 jour · 6 sessions
+1256|40 à 100 étudiants
+1257|L'ère de la robotique humanoïde
+1258|Fondamentaux de la robotique humanoïde, paysage actuel du secteur, applications et tendances émergentes, et présentation de la plateforme Pachu.
+1259|45 min
+1260|Pachu en direct : démonstration interactive
+1261|Marche, gestes, mouvements de mains, conversation par IA, interaction vocale et comportements robotiques programmés.
+1262|À l'intérieur d'un robot humanoïde
+1263|Systèmes de calcul, caméras, capteurs IMU, moteurs, articulations et actionneurs, architecture logicielle, systèmes d'alimentation, batteries et limites de fonctionnement.
+1264|60 min
+1265|Programmer un robot humanoïde
+1266|Introduction à Python, architecture du SDK du robot, API, fondamentaux de ROS 2, commandes de mouvement, programmation de comportements, et considérations d'exploitation et de sécurité.
+1267|90 min
+1268|L'intelligence artificielle rencontre la robotique
+1269|Reconnaissance vocale, synthèse vocale, grands modèles de langage, systèmes de connaissances robotiques, vision par ordinateur, interaction multilingue et flux de l'IA à l'action.
+1270|Défi innovation Pachu
+1271|Des équipes d'étudiants identifient un problème réel et développent une solution à base de robot humanoïde avec une méthode structurée de résolution et de présentation.
+1272|Objectifs pédagogiques
+1273|Ce que les étudiants comprendront.
+1274|<0></0>L'architecture d'un robot humanoïde moderne
+1275|<0></0>Le rôle des capteurs, actionneurs, du calcul et de l'alimentation
+1276|<0></0>La locomotion humanoïde de base et le mouvement coordonné
+1277|<0></0>Les notions de base des SDK, API, Python et ROS 2
+1278|<0></0>Comment la voix, les LLM, la vision par ordinateur et les systèmes de connaissances se connectent aux robots physiques
+1279|<0></0>L'interaction humain-robot et le déploiement sûr des robots
+1280|<0></0>Comment transformer un apprentissage technique en cas d'usage humanoïde concret
+1281|Contenu technique
+1282|Six domaines, un système fonctionnel.
+1283|Architecture humanoïde
+1284|Calcul, alimentation, articulations et conception globale du système.
+1285|Caméras, IMU et perception de l'environnement.
+1286|Locomotion
+1287|Équilibre, mouvement coordonné et notions de contrôle.
+1288|Logiciel robotique
+1289|Notions de SDK, API, Python et ROS 2.
+1290|Intégration de l'IA
+1291|Voix, LLM, systèmes de connaissances et vision par ordinateur.
+1292|Interaction humain-robot
+1293|Concevoir des expériences robotiques sûres et utiles.
+1294|Défi Construire avec Pachu
+1295|Les étudiants conçoivent une solution humanoïde.
+1296|Les équipes choisissent un problème réel et proposent une réponse humanoïde selon une même méthode : Problème → Solution robotique → Technologie nécessaire → Interaction.
+1297|Assistant de campus
+1298|Orientation des visiteurs et informations sur le campus.
+1299|Réceptionniste IA
+1300|Accueil et questions fréquentes.
+1301|Assistant pédagogique
+1302|Apprentissage interactif et démonstrations.
+1303|Robot événementiel
+1304|Engagement du public et interaction avec la marque.
+1305|Assistant industriel
+1306|Soutien aux processus et concepts d'inspection.
+1307|Conçu pour les départements d'ingénierie.
+1308|D'autres étudiants sérieusement intéressés par l'IA et la robotique peuvent aussi participer.
+1309|<0></0>Six heures d'apprentissage technique structuré et pratique
+1310|<0></0>Interaction en direct avec un humanoïde commercial
+1311|<0></0>Présentations des solutions d'équipe du défi Construire avec Pachu
+1312|Atelier développeur humanoïde →
+1313|Partenariat laboratoire de robotique pour universités | Rentobots
+1314|Créez un environnement d'apprentissage et d'innovation en robotique grâce aux partenariats laboratoire de Rentobots pour universités et établissements d'enseignement.
+1315|Partenariat laboratoire de robotique | Rentobots
+1316|Créez des laboratoires de robotique et des partenariats éducatifs avec Rentobots.
+1317|Robots disponibles pour un laboratoire Rentobots
+1318|Pachu, le robot humanoïde G1 EDU
+1319|Quadrupède D1
+1320|Kuttappan, le chien robot Go2 Pro
+1321|Plateforme de robot quadrupède à roues
+1322|Partenaire laboratoire de robotique
+1323|Partenaire
+1324|Une capacité robotique permanente sur votre campus.
+1325|Un laboratoire de robotique co-brandé, toute l'année. Rentobots fournit le matériel, la formation, les études de cas et le support, et organise des événements phares récurrents, pour que la robotique fasse partie de votre établissement plutôt que d'une visite d'un jour.
+1326|Durée
+1327|Annuel
+1328|Plusieurs promotions
+1329|Matériel
+1330|Location ou achat
+1331|Support
+1332|Toute l'année
+1333|Phase 1
+1334|Installation du laboratoire
+1335|Installation des robots, sensibilisation à la sécurité, tests de référence et présentation de la plateforme.
+1336|Phase 2
+1337|Formation de base
+1338|Pilotage des robots, Python et C++, ROS 2, SDK/API et fondamentaux des capteurs pour enseignants et étudiants.
+1339|Phase 3
+1340|Études de cas guidées
+1341|Expériences pratiques structurées sur les plateformes robotiques choisies.
+1342|Phase 4
+1343|Développement étudiant
+1344|Les équipes développent des applications d'IA, d'automatisation et de robotique intégrée.
+1345|Phase 5
+1346|Recherche et vitrine
+1347|Projets avancés, prototypes, démonstrations et une vitrine université-industrie.
+1348|Ce que fournit Rentobots
+1349|Tout ce dont le laboratoire a besoin pour fonctionner.
+1350|<0></0>Packs de matériel robotique et accessoires
+1351|<0></0>Installation et mise en service
+1352|<0></0>Formation des enseignants et opérateurs
+1353|<0></0>Sessions de formation pratique pour les étudiants
+1354|<0></0>Supports d'études de cas structurés
+1355|<0></0>Exemples de projets Python et ROS 2
+1356|<0></0>Accompagnement SDK/API quand la plateforme le permet
+1357|<0></0>Dépannage technique et support
+1358|<0></0>Accompagnement des projets et de la recherche
+1359|<0></0>Cadre de certification
+1360|<0></0>Sessions optionnelles avec spécialistes et invités
+1361|Options du partenariat
+1362|Intégré à l'année.
+1363|Journée annuelle de la robotique humanoïde
+1364|Un événement phare récurrent sur votre campus.
+1365|Club de robotique du campus
+1366|Une communauté pratique pour les projets robotiques étudiants.
+1367|Développement des enseignants
+1368|Initiation à la robotique humanoïde et à l'IA pour les enseignants.
+1369|Projets étudiants
+1370|Sujets de robotique orientés industrie.
+1371|Certification d'opérateur de robots
+1372|Un parcours pratique d'exploitation pour les étudiants.
+1373|Ateliers avancés
+1374|IA, ROS 2, simulation et développement humanoïde.
+1375|Projet intégré phare
+1376|Tous les robots, un seul flux de travail.
+1377|Un robot mobile apporte un objet à un poste, la vision industrielle l'identifie, le bras robotique le positionne, la pince le manipule et l'humanoïde interagit avec l'opérateur : un flux complet d'IA, de robotique et d'automatisation.
+1380|SDK/API du robot
+1381|Vision par ordinateur
+1383|Apprentissage par renforcement
+1385|Fusion de capteurs
+1386|Planification de mouvement
+1387|Manipulation
+1388|Adéquation académique
+1389|Adapté à tous les niveaux d'études.
+1394|Projets de fin d'études
+1395|Recherche des enseignants
+1396|Laboratoires d'innovation
+1397|Hackathons
+1398|Compétitions de robotique
+1399|Projets financés par l'industrie
+1400|<0></0>Un laboratoire de robotique co-brandé actif toute l'année
+1401|<0></0>Des enseignants formés et plusieurs promotions d'étudiants
+1402|<0></0>Des événements phares et vitrines récurrents
+1403|<0></0>Un flux de projets, de publications et de collaborations industrielles
+1404|Programme semestriel de formation en robotique | Rentobots
+1405|Découvrez des parcours semestriels en robotique conçus pour initier les étudiants à la robotique, aux projets pratiques et aux technologies émergentes.
+1406|Programme semestriel de robotique | Rentobots
+1407|Découvrez des parcours semestriels en robotique.
+1408|Plateforme de robot quadrupède à roues utilisée dans le Programme de développement semestriel
+1409|Programme de développement semestriel
+1410|Un programme d'un semestre construit autour d'études de cas réelles. Rentobots déploie des robots sur le campus, encadre les équipes d'étudiants en cinq phases et conclut par une démo en direct, un jeu de données et un rapport technique d'étude de cas.
+1411|Un semestre
+1412|Équipes d'étudiants
+1413|Phases
+1414|5, chacune avec un livrable
+1415|4 plateformes robotiques
+1416|Découvrir
+1417|Sécurité robotique, architecture matérielle, capteurs, actionneurs, contrôleurs et présentation des SDK/API.
+1418|<0>Livrable :</0> équipes formées et étude de cas choisie
+1419|Fondamentaux
+1420|Notions d'intégration Python et ROS 2, communication avec le robot, contrôle, journalisation des données et flux de simulation.
+1421|<0>Livrable :</0> contrôle de base et chaîne de données
+1422|Développement
+1423|Programmation du quadrupède, du bras et de la pince ; perception, manipulation et développement d'applications.
+1424|<0>Livrable :</0> prototype fonctionnel d'un sous-système
+1425|Conception d'expériences, collecte de données, tests, indicateurs, documentation et itération.
+1426|<0>Livrable :</0> résultats de recherche et jeu de données
+1427|Démonstration
+1428|Intégration, validation finale, démo en direct, présentation et rapport technique.
+1429|<0>Livrable :</0> prototype final et rapport d'étude de cas
+1430|Quatre machines, quatre axes de recherche.
+1431|Quadrupède
+1432|Expériences de locomotion, navigation, perception, inspection autonome et IA/SDK.
+1433|Bras robotique
+1434|Planification de mouvement, contrôle de trajectoire, téléopération, apprentissage par imitation et collecte de données.
+1435|Pince robotique
+1436|Préhension, préhension-dépose, jeux de données de manipulation et développement d'effecteurs.
+1437|Humanoïde G1
+1438|Trois sessions d'atelier invitées : architecture et fonctionnement ; SDK et mouvement ; IA et recherche.
+1439|Dix sujets au choix dès le premier jour.
+1440|<0></0>Inspection autonome par quadrupède et navigation sur le campus
+1441|<0></0>Perception du chien robot, évitement d'obstacles et patrouille intelligente
+1442|<0></0>Planification de mouvement du bras robotique et manipulation de précision
+1443|<0></0>Préhension-dépose guidée par vision avec le bras et la pince
+1444|<0></0>Téléopération et données de démonstration humaine pour l'apprentissage robotique
+1445|<0></0>Recherche sur la préhension : détection, estimation de pose et saisie adaptative
+1446|<0></0>Recherche sur les membres supérieurs humanoïdes à partir de la cinématique du bras et de jeux de données
+1447|<0></0>Flux multi-robots : détection mobile et manipulation par bras
+1448|<0></0>Interface de commande en langage naturel par IA/LLM pour robots
+1449|<0></0>Prototypes industriels pour la logistique, le commerce, l'hôtellerie ou l'automatisation de labo
+1450|<0></0>Accès pratique aux plateformes robotiques tout au long du semestre
+1451|<0></0>Choix de l'étude de cas et encadrement technique
+1452|<0></0>Expérience de programmation, d'intégration et de tests
+1453|<0></0>Documentation des jeux de données et des expériences
+1454|<0></0>Une démo finale fonctionnelle ou une preuve de concept
+1455|<0></0>Un rapport technique d'étude de cas et une présentation
+1456|<0></0>Une voie vers des publications, des projets de fin d'études et des collaborations industrielles
+1457|Partenaire laboratoire de robotique →
+1458|Programmes de formation et d'enseignement en robotique | Rentobots
+1459|Découvrez des programmes d'enseignement en robotique, des expériences d'apprentissage pratique, des ateliers et des formations orientées industrie avec Rentobots.
+1460|Programmes de formation en robotique | Rentobots
+1461|Découvrez des programmes d'enseignement et de formation pratique en robotique.
+1462|Plateformes de formation
+1463|Pachu, l'humanoïde Unitree G1 EDU
+1464|Kuttappan, le chien robot Unitree Go2 Pro
+1465|Deux bras robotiques avec pinces sur une table, l'un guidé à la main pour commander l'autre
+1466|Logo Python
+1467|Voir le programme Expérience campus
+1468|Voir le programme Immersion en robotique humanoïde
+1469|Voir le programme Atelier développeur humanoïde
+1470|Voir le Programme de développement semestriel
+1471|Voir le programme Partenaire laboratoire de robotique
+1472|Kuttappan, le chien robot utilisé pour la formation des opérateurs
+1473|Programmes · Enseignement de la robotique
+1474|Apprenez la robotique sur <0>de vrais robots.</0>
+1475|Ateliers pratiques sur les humanoïdes, programmes pour campus et formation d'opérateurs de robots, assurés par l'équipe qui déploie Pachu et Kuttappan chaque semaine. Choisissez le parcours qui vous convient.
+1476|<0>Pour les établissements</0> <1/>
+1477|Universités et grandes écoles
+1478|Amenez un vrai humanoïde sur le campus : d'une expérience de 3 heures à un laboratoire de robotique toute l'année.
+1479|Voir les programmes campus →

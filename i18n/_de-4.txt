@@ -1,0 +1,250 @@
+900|Ein leichter, wendiger Humanoid mit Stereokamera und Vier-Mikrofon-Array – ein günstiger Einstieg in Humanoide.
+901|1,23 m · 29 kg
+902|26 Freiheitsgrade
+903|Etwa 1 Std. Akku
+905|Unitrees Humanoid in Menschengröße, etwa 1,8 m groß – gebaut für Forschung zu verkörperter KI, Live-Demos und vielseitige Einsätze.
+906|1,82 m groß
+907|31 Freiheitsgrade
+908|Etwa 3 Std. Akku
+910|Der verbesserte H1 in Menschengröße, mit Armen mit 7 und Beinen mit 6 Freiheitsgraden für Manipulation und Allzweckaufgaben.
+911|1,78 m · 70 kg
+912|27 Freiheitsgrade
+913|360 N·m Beine
+915|Ein Humanoid in Menschengröße für Tempo und Stabilität, laut Unitree mit 3,3 m/s Gehgeschwindigkeit.
+916|1,80 m · 47 kg
+917|360 N·m Gelenke
+918|Feuerwehr-Vierbeiner
+919|Ein Feuerwehrroboter auf Beinen, der einen Wasser- oder Schaumwerfer in Hitze, Rauch und Trümmer trägt, wo der Einsatz von Personal zu gefährlich ist.
+920|40 L/s Durchfluss
+921|60 m Reichweite
+922|Wasser oder Schaum
+924|Robuster Industrie-Vierbeiner für Kraftwerksinspektion, Notfalleinsätze und harte Außeneinsätze.
+925|120 kg Last im Stand
+926|4–6 Std. Akku
+928|Rad-Bein-Version des B2 – schnell auf ebenem Boden und trotzdem fähig, Treppen, Hänge und Trümmer zu bewältigen.
+929|Bis zu 15 km/h
+930|Etwa 30 km Reichweite
+932|Mittelgroßer Industrie-Vierbeiner und offene Entwicklungsplattform für Logistik, Inspektion und Rettung.
+933|100 kg Last im Stand
+935|Über 5 Std. Akku, etwa 20 km
+937|Kompakter Industrie-Vierbeiner mit offener Entwicklerplattform – leicht zu tragen, für den Außeneinsatz gebaut.
+938|Etwa 20 kg
+939|Bis zu 65 kg Last im Stand
+942|Die höchste Go2-EDU-Konfiguration mit Verbesserungen gegenüber dem U2 für anspruchsvolle Forschungs- und Autonomieprojekte.
+943|Bis zu 5 m/s
+944|12 kg max. Nutzlast
+945|2–4 Std. Akku
+947|Eine Stufe über dem U1 mit mehr Leistung für Labore mit anspruchsvollerer Wahrnehmungs- und Navigationsarbeit.
+948|4D-LiDAR
+950|Das Einstiegs-Go2-EDU mit vollem SDK-Zugang, ideal für Programmierkurse, Hochschullabore und praxisnahen Robotikunterricht.
+951|15.000-mAh-Akku
+952|2–4 Std. Laufzeit
+954|Mit integriertem 8-Kern-Prozessor und mehr Tempo als der Air. Wendig, reaktionsschnell und ein Publikumsliebling auf Events.
+955|Bis zu 3,5 m/s
+956|8 kg Nutzlast
+957|8-Kern-CPU
+959|Der leichteste Einstieg in die Laufrobotik: ein 15 kg schwerer Roboterhund mit 4D-LiDAR für Demos, Öffentlichkeitsarbeit und erste Projekte.
+960|Bis zu 2,5 m/s
+961|7 kg Nutzlast
+963|Rad-Bein-Go2 auf 7-Zoll-Luftreifen – rollt schnell über offenes Gelände und steigt über Hindernisse.
+964|Rad-Bein-Hybrid
+965|16 Gelenke
+966|1,5–3 Std. Akku
+967|Cobot
+968|Unitree Z1 Arm
+969|Ein sechsachsiger Arm zur Montage auf Roboterhunden oder Werkbänken, für Pick-and-Place, Logistik und Forschung.
+970|6 Achsen
+971|2–3 kg Nutzlast
+972|740 mm Reichweite
+973|Unitree D1-T Arm
+974|Ein leichter sechsachsiger Arm mit Greifer, paarweise genutzt für Teleoperation und Datenerfassung für Roboterlernen.
+975|6 Achsen + Greifer
+976|500 g Nutzlast
+977|670 mm Reichweite
+979|Vierachsiger Tisch-Roboterarm für MINT-Labore – Pick-and-Place, Zeichnen, Lasergravur und 3D-Druck-Unterricht.
+980|320 mm Reichweite
+981|±0,2 mm Wiederholgenauigkeit
+983|Leichter Tisch-Roboterarm für Klassenzimmer und erste Robotikstunden.
+984|250 g Nutzlast
+985|340 mm Reichweite
+986|4 Achsen
+988|Sechsachsiger Tisch-Cobot für Ingenieurhochschulen, Forschungslabore und Ausbildungszentren.
+989|750 g Nutzlast
+990|450 mm Reichweite
+991|±0,1 mm Wiederholgenauigkeit
+993|Kompakter vierachsiger Tisch-Cobot für Kleinserienfertigung, Laborautomatisierung und Tests.
+994|500 g Nutzlast (750 g max.)
+995|440 mm Reichweite
+996|±0,05 mm Wiederholgenauigkeit
+998|SCARA-Roboter für schnelle, präzise Montage und Handhabung in der Leichtindustrie.
+999|1,5 kg Nutzlast
+1000|400 mm Reichweite
+1001|±0,02 mm Wiederholgenauigkeit
+1003|Leichter sechsachsiger Cobot aus Dobots CRA-Serie für Montage, Tests und Laborautomatisierung.
+1004|3 kg Nutzlast
+1005|620 mm Reichweite
+1007|Vielseitiger sechsachsiger Cobot für Pick-and-Place, Schrauben und Maschinenbeschickung.
+1008|5 kg Nutzlast
+1009|900 mm Reichweite
+1011|Sechsachsiger Cobot mit kompakter Reichweite für enge Arbeitszellen und Fertigungslinien.
+1012|800 mm Reichweite
+1014|Sechsachsiger Cobot mit großer Reichweite von 1,3 m für Maschinenbeschickung und größere Teile.
+1015|10 kg Nutzlast
+1016|1300 mm Reichweite
+1017|±0,03 mm Wiederholgenauigkeit
+1019|Sechsachsiger Cobot für schwerere Teile und Werkzeuge in der Fertigungslinie.
+1020|12 kg Nutzlast
+1021|1200 mm Reichweite
+1023|Sechsachsiger Cobot mit hoher Nutzlast und kompakter Reichweite von 1 m für schwere Handhabung.
+1024|16 kg Nutzlast
+1025|1000 mm Reichweite
+1027|Robuster sechsachsiger Cobot mit 1,7 m Reichweite für Palettierung und große Lasten.
+1028|20 kg Nutzlast
+1029|1700 mm Reichweite
+1031|Schwerlast-Cobot für Palettierung und Materialhandhabung in anspruchsvollen Werken.
+1032|30 kg Nutzlast
+1033|1800 mm Reichweite
+1035|Kompakter Cobot für die Automatisierung von Restaurants, Cafés und Einzelhandel.
+1036|2 kg Nutzlast
+1037|625 mm Reichweite
+1039|Service-Cobot mit Kraftregelung für Aufgaben wie Massage, Einzelhandel und Laborarbeit.
+1040|850 mm Reichweite
+1041|Reinigungsroboter
+1043|Gewerblicher 4-in-1-Reinigungsroboter – kehrt, schrubbt, saugt und wischt Büros, Einkaufszentren, Krankenhäuser und Schulen.
+1044|17.000 Pa Saugkraft
+1045|5 Std. Schrubben
+1047|KI-gestützter 4-in-1-Reiniger für große gewerbliche Flächen, mit KI-Punktreinigung und optionaler Station.
+1048|Bis zu 3000 m²/h (Punktmodus)
+1049|50-Ah-Akku
+1051|Großer KI-Scheuersauger für große Gewerbeflächen – kehrt und schrubbt in einem Durchgang.
+1052|Bis zu 2000 m²/h
+1053|75-L-Frischwassertank
+1054|Bis zu 7,5 Std.
+1056|Kompakter Scheuersauger für schmale Gänge und Reinigung während der Öffnungszeiten.
+1057|Bis zu 1,0 m/s
+1058|2,5–4 Std. Laufzeit
+1060|KI-Kehrroboter für trockenen Schmutz in großen Gebäuden wie Lagern, Fabriken und Parkhäusern.
+1061|Bis zu 1800 m²/h
+1062|4–8 Std. Laufzeit
+1063|Bis zu 1,2 m/s
+1065|KI-Kehrroboter für außen und halboffene Bereiche mit 3D-Wahrnehmung für Campus, Plätze und Parkplätze.
+1066|Bis zu 2200 m²/h
+1067|5–10 Std. Laufzeit
+1068|Lieferroboter
+1070|Freundlicher Servierroboter mit Katzengesicht, der Tabletts in Restaurants und Hotels trägt.
+1071|40 kg Last (10 kg/Tablett)
+1072|13 Std. Akku
+1074|Lieferroboter mit Front-Bildschirmen für Werbung – für Restaurants, Handel und Events.
+1075|11 Std. Akku
+1076|10,1″ + 18,5″ Bildschirme
+1078|Mehrstöckiger Lieferroboter für Hotels und Büros, auch auf halboffenen Routen.
+1079|10 kg pro Fach
+1080|9 Std. Akku
+1081|4 Std. Ladezeit
+1083|Schwerlast-Industrie-AMR für den Warentransport in Lagern und Fabriken, per Aufzug über mehrere Etagen.
+1084|600 kg Last
+1085|12 Std. Akku
+1087|KI-Palettenroboter für Lager und Fertigungslinien.
+1088|2000 kg Last
+1089|200 mm Hubhöhe
+1090|12 Std. Akku (ohne Last)
+1091|Rasenmäher
+1093|Gewerblicher Mähroboter für große Rasenflächen wie Sportplätze und Parks – mäht und sammelt das Schnittgut.
+1094|1,52 m Schnittbreite
+1095|Bis zu 8000 m²/h
+1096|8–10 Std. Laufzeit
+1097|Begleitroboter
+1099|Kleiner Tisch-Begleitroboter mit ausdrucksstarken Emotionen und verspielter Persönlichkeit.
+1100|13,3 cm groß
+1101|1,5 Std. Akku
+1103|KI-Tisch-Roboterhaustier mit über 1000 Ausdrücken und Bewegungen, das auf Sie reagiert.
+1104|Gesichtserkennung
+1105|Über 10 Sensoren
+1106|HD-Kamera
+1108|EMO mit Heimstation – läuft selbst zum Laden zurück und bewegt sich in einem festgelegten Bereich.
+1109|Selbstladend
+1110|Home-Fence-Bereichsgrenze
+1111|LED-Matrix-Display
+1113|Familien-Roboterhaustier mit Spielen und KI-Chat, das Familienmitglieder erkennt.
+1114|2 Std. Spielzeit
+1115|3D-ToF-Sensor
+1117|KI-Schreibtischbegleiter, der Ihr iPhone per MagSafe hält und bei Zusammenfassungen und Nachfassaktionen hilft.
+1118|3-Achsen-Bewegung
+1119|Qi2-Laden mit 15 W
+1120|iPhone 12 oder neuer
+1121|Mobiler Roboter (AMR)
+1123|Ein robuster geländegängiger mobiler Roboter mit Allradantrieb als Transporter. Er bewegt bis zu 175 kg von Station zu Station in der Fabrik und meistert draußen raue Wege, Steigungen und enge Gassen.
+1124|175 kg Nutzlast
+1125|7 Std. Laufzeit
+1126|Max. 10 km/h
+1127|30° Steigung
+1128|IP67-abgedichtet
+1129|700 mm breit
+1130|Unitree, Go2, G1, H1, R1, Z1 und D1 sind Produkte und Marken von Unitree Robotics. Produktbilder mit freundlicher Genehmigung von Unitree Robotics. Die technischen Daten stammen vom Hersteller und können je nach Konfiguration variieren – fragen Sie uns nach dem aktuellen Datenblatt.
+1131|Unsicher, welcher Roboter passt? <0>Fragen Sie uns.</0>
+1132|Robotik-Campuserlebnis für Hochschulen | Rentobots
+1133|Bringen Sie humanoide Roboter und interaktive Robotikerlebnisse auf Ihren Campus. Führen Sie Studierende mit Rentobots an neue Robotiktechnologien heran.
+1134|Robotik-Campuserlebnis | Rentobots
+1135|Bringen Sie interaktive Robotikerlebnisse auf Ihren Campus.
+1136|Brotkrumen-Navigation
+1137|Roboter im Programm Campuserlebnis
+1139|Campuserlebnis
+1140|Einführung
+1141|Ein echter Humanoid auf Ihrer Campusbühne.
+1142|Ein dreistündiges Programm, das Pachu, unseren G1-EDU-Humanoiden, für eine Live-Demo, eine Einführung in die humanoide Robotik und eine offene technische Fragerunde auf Ihren Campus bringt. Der schnellste Weg, in allen Fachbereichen Interesse zu wecken.
+1143|Angebot anfordern
+1144|Module ansehen
+1145|3 Stunden
+1146|Gruppe
+1147|100–300 Studierende
+1148|Format
+1149|Hörsaal / Bühne
+1151|Programmmodule
+1152|Was passiert, Schritt für Schritt.
+1153|Teil 1
+1154|Humanoide Robotik heute
+1155|Was humanoide Roboter sind, wohin sich die Branche entwickelt und wie sie eingesetzt werden, mit einer Einführung in die Pachu-Plattform.
+1156|Teil 2
+1157|Pachu live
+1158|Eine Live-Demo von Gehen, Gesten, Handbewegungen und programmierten Roboterverhalten.
+1159|Teil 3
+1160|KI-Interaktion
+1161|Pachu antwortet per KI-gestützter Unterhaltung und Sprachinteraktion und zeigt, wie Sprachmodelle mit einem physischen Roboter verbunden werden.
+1162|Teil 4
+1163|Technische Fragerunde
+1164|Studierende und Lehrende stellen ihre Fragen direkt an das Robotikteam von Rentobots.
+1165|Für den ganzen Campus gemacht.
+1166|Offen für alle Fachbereiche. Ideal als Auftaktmoment, Höhepunkt einer Technikmesse oder erster Schritt vor einem vertiefenden Programm.
+1167|Informatik / IT
+1168|KI & ML / Data Science
+1169|Robotik & Automatisierung
+1170|Elektronik & Nachrichtentechnik
+1171|Elektrotechnik
+1172|Maschinenbau
+1173|Mechatronik
+1174|Ergebnisse
+1175|Was Teilnehmende mitnehmen.
+1176|<0></0>Begeisterung für Robotik auf dem ganzen Campus
+1177|<0></0>Ein erster Blick ins Innere einer kommerziellen Humanoid-Plattform
+1178|<0></0>Studierende, die tiefer einsteigen wollen, für das nächste Programm identifiziert
+1179|<0></0>Eine klare Empfehlung für den nächsten Schritt Ihrer Einrichtung
+1180|Sicherheits- und Betriebsprotokoll
+1181|Sicherheit geht immer vor.
+1182|<0></0>Roboter stehen jederzeit unter Aufsicht von geschultem Rentobots-Personal.
+1183|<0></0>Teilnehmende folgen den Anweisungen des Roboter-Operators.
+1184|<0></0>Um den Roboter wird ein kontrollierter Abstand gehalten; Berührung nur auf Anweisung.
+1185|<0></0>Die Betriebszeit hängt von Akkustand, Aktivität und Bedingungen ab; Ladepausen sind eingeplant.
+1186|<0></0>Rentobots kann jede Aktivität unterbrechen, wenn die Sicherheit von Roboter oder Teilnehmenden gefährdet sein könnte.
+1187|Was Ihre Einrichtung bereitstellt
+1188|Anforderungen an den Campus.
+1189|Geeigneter Innenraum
+1190|Zuverlässige Stromversorgung
+1191|Schnelles Internet / WLAN
+1192|Beamer oder LED-Bildschirm
+1193|Audioanlage
+1194|Tische für technische Sessions
+1195|Kontrollierter Demonstrationsbereich
+1196|Lehrkraft als Koordinator und Koordination der Studierenden
+1197|Geeigneter Zugang für Robotertechnik
+1198|Nächster Schritt im Lernpfad
+1199|Humanoid-Robotik-Immersion →

@@ -1,0 +1,290 @@
+300|Kann ich allein teilnehmen?<0>+</0>
+301|Ja. Die meisten Reisenden melden sich einzeln an und lernen geschäftsorientierte Menschen aus der ganzen Branche kennen.
+302|Was sind 6S- und 7S-Stores?<0>+</0>
+303|Robotik-Erlebnisstores, die Verkauf, Service, Ersatzteile und Live-Demos an einem Ort vereinen: ein Modell, das Sie in Ihren eigenen Markt mitnehmen können.
+304|Kann ich Roboter kaufen oder Verträge abschließen?<0>+</0>
+305|Ja. Auf der Mini-Zuliefermesse können Sie Käufe, Vertrieb und Partnerschaften direkt mit Zulieferern besprechen. Käufe sind nicht im Reisepreis enthalten.
+306|Wie ist es mit dem Essen?<0>+</0>
+307|Tägliche Mahlzeiten sind inklusive, und vegetarische Optionen gibt es während der gesamten Reise.
+308|Die Roboter von morgen werden in Shenzhen gebaut. <0>Kommen Sie und sehen Sie, wie.</0>
+310|Vierbeiner-Roboter D1 | Robotiklösungen | Rentobots
+311|Entdecken Sie den Vierbeiner-Roboter D1 und sein Potenzial für Robotikforschung, Demonstrationen und reale Anwendungen.
+312|Vierbeiner-Roboter D1 | Rentobots
+313|Entdecken Sie den Vierbeiner-Roboter D1 und seine Anwendungen.
+314|Rentobots Startseite
+316|Menü öffnen
+317|Industrieller Vierbeiner-Roboter D1 mit Chromgehäuse und gelben Akzenten
+318|Demo buchen
+319|Neu · Industrie
+320|Industrieller Vierbeiner D1
+321|Ein autonomer Inspektionsroboter für Fabriken, Anlagen und Gefahrenbereiche. D1 patrouilliert selbstständig, prüft mit Kameras, Wärme- und Gassensoren und meldet Probleme per KI, damit Ihre Mitarbeitenden sich keiner Gefahr aussetzen müssen.
+322|Demo vor Ort buchen <0/>
+323|Fähigkeiten ansehen
+324|Schutz
+326|Laufzeit
+327|6+ Std.
+328|Betrieb
+329|<0></0>D1 · Patrouillenmodus
+330|Route 04 / 12
+331|WÄRME · <0>78°C ▲</0> Motor 3
+332|GAS · 0,0 ppm OK
+333|LIDAR · Kartierung
+334|Nutzlast
+335|Bis zu 70 kg
+336|Sensoren, Werkzeuge, Arme
+337|Geschwindigkeit
+338|Schnell zwischen Prüfpunkten
+339|Akku
+340|Dauerbetrieb
+341|Abdichtung
+342|Staub- und wasserdicht
+343|Temperatur
+344|−20 bis 55°C
+345|Allwettertauglich
+346|Wahrnehmung
+348|3D-Kartierung, Navigation
+349|Warum D1
+350|Sicherere Standorte. Weniger Ausfälle. Bessere Daten.
+351|D1 übernimmt routinemäßige und riskante Inspektionsrunden, damit Ihr Team seine Zeit mit dem Beheben von Problemen verbringt statt mit deren Suche.
+352|Hält Menschen aus der Gefahrenzone
+353|Geht anstelle Ihres Personals in giftige, heiße, hochspannungsführende und schwer zugängliche Bereiche und senkt so Sicherheitsvorfälle.
+354|Prüft rund um die Uhr
+355|Geplante Patrouillen bei Tag und Nacht, bei jedem Wetter, jedes Mal gleich, ohne Zusatzschichten.
+356|Erkennt Fehler früh
+357|Wärme-, Gas-, Akustik- und KI-Bildprüfungen erkennen Überhitzung, Lecks und ungewöhnliche Geräusche, bevor daraus Ausfälle werden.
+358|Macht aus Runden Daten
+359|Jede Patrouille wird zu einem strukturierten Bericht mit Warnungen und Trends und baut Ihre Historie für vorausschauende Wartung auf.
+360|Fähigkeiten
+361|Gebaut, um zu sehen, zu messen und zu berichten
+362|Eine robuste Laufplattform mit modularem Nutzlastschacht, damit D1 für die Aufgabe Ihres Standorts ausgerüstet werden kann.
+363|Mobilität
+364|Bewältigt Treppen, Hänge, Rohre und Bordsteine
+365|Meistert raue, unebene Industrieböden
+366|Allwettertauglich, IP67-abgedichtet
+367|Sicht
+368|Industrielle RGB- und Zoomkameras
+369|360°-Panoramasicht
+370|Dual-Spektrum-Wärmebild-Gimbal
+371|Umgebungssensorik
+372|Gaserkennung und Gas-Fernmessung
+373|Temperatur und Luftfeuchtigkeit
+374|Akustische Überwachung und Mikrofon
+375|KI-Inspektion
+376|Visuelle Anomalieerkennung
+377|Zustandsüberwachung von Anlagen
+378|Anlagenerkennung
+379|Autonome Patrouille
+380|Folgt festgelegten Inspektionsrouten
+381|LiDAR-Kartierung und Navigation
+382|Geplante Einsätze, bei Tag und Nacht
+383|Fernbedienung
+384|Drahtloses Live-Video und Daten
+385|Dashboard, Warnungen und Berichte
+386|SDK für eigene Entwicklung
+387|So funktioniert es
+388|Von der Patrouille zur Maßnahme
+389|Schritt 01
+390|Patrouillieren
+391|D1 fährt seine geplante Inspektionsroute ab und sammelt Bild-, Wärme-, Gas- und Tondaten.
+392|Schritt 02
+393|Erkennen
+394|Die KI verarbeitet jeden Messwert und markiert Abweichungen vom Normalzustand.
+395|Schritt 03
+396|Berichten
+397|Befunde kommen als Warnungen und strukturierter Bericht, mit Zeit und Ort versehen.
+398|Schritt 04
+399|Handeln
+400|Ihr Wartungsteam erhält klare, umsetzbare Informationen und behebt Probleme frühzeitig.
+401|Anwendungsfälle
+402|Wo D1 arbeitet
+403|Inspektionsaufgaben
+404|Schwere Maschinen und Komponenten
+405|Produktionshallen und Versorgungsanlagen
+406|Gesperrte und gefährliche Bereiche
+407|Visuelle Zustandsüberwachung
+408|Daten für vorausschauende Wartung
+409|Digitale Inspektionsberichte
+410|Branchen
+411|Kraftwerke und Umspannwerke
+412|Öl, Gas und Chemie
+413|Lager und Logistik
+414|Bau und Tunnel
+415|Sicherheitsstreife
+416|Technische Daten
+417|Technische Details
+418|Plattform
+419|Modularer Vierbeiner für den Industrieeinsatz
+420|Max. Nutzlast
+421|Akkulaufzeit
+422|Über 6 Stunden Dauerbetrieb (ohne Last)
+423|Betriebstemperatur
+424|−20 °C bis +55 °C
+425|LiDAR-, RGB-, Zoom- und 360°-Kameras
+426|Nutzlastoptionen
+427|Dual-Spektrum-Gimbalkamera, Gas-Fernmessgerät, Überwachungsmikrofon, Temperatur-/Feuchtesensoren, drahtloses Netzwerk
+428|Software
+429|KI-Inspektion, Einsatzverwaltung, Dashboard, Warnungen und Berichte; SDK für Weiterentwicklung
+430|Die endgültigen Daten hängen von der für Ihren Standort gewählten Konfiguration ab.
+431|Pilotprogramme offen
+432|Erleben Sie D1 an Ihrem Standort
+433|Wir begehen Ihre Anlage, wählen die wertvollsten Inspektionsrouten und führen mit unseren geschulten Operatoren einen kontrollierten Pilot durch.
+434|Leistungen entdecken
+436|Kozhikode · Hyderabad
+437|Roboter für Events in Indien mieten | Rentobots
+438|Mieten Sie humanoide Roboter und Roboterhunde für Firmenevents, Messen, Hochzeiten und Markenaktionen. Buchen Sie Ihr Robotererlebnis bei Rentobots.
+439|Buchen Sie humanoide Roboter und Roboterhunde für Ihr nächstes Event.
+440|Der humanoide Roboter Pachu geht in traditioneller Kerala-Tracht durch ein Einkaufszentrum
+441|Der Roboterhund Kuttappan läuft auf die Kamera zu
+442|Vierbeiner-Roboter D1 mit Chromgehäuse und gelben Akzenten auf weißem Hintergrund
+443|Art des Events
+444|Robotermomente
+445|z. B. Kochi
+446|Saal, Hotel oder Campus
+447|Damit wir Sie zurückrufen können
+448|Motto, Kostüm, Skriptideen, Markenfarben…
+449|Ihre Buchung
+450|Buchen Sie einen Roboter für <0>Ihr Event.</0>
+451|Wählen Sie Ihren Roboter, erzählen Sie uns vom Anlass und senden Sie es uns. Wir antworten mit Verfügbarkeit und Ihrem endgültigen Angebot.
+452|<0>01</0>Stellen Sie Ihre Buchung unten zusammen – etwa 2 Minuten
+453|<0>02</0>Senden Sie sie mit einem Klick
+454|<0>03</0>Wir bestätigen Termin und Angebot
+455|Buchungsassistent
+456|Stellen Sie Ihre Roboterbuchung zusammen.
+457|Wählen Sie einen Roboter, erzählen Sie uns vom Event und senden Sie es uns. Wir bestätigen Verfügbarkeit und Ihr endgültiges Angebot.
+458|Wählen Sie Ihren Roboter
+459|Wählen Sie einen oder mehrere – sie harmonieren hervorragend. <0>Robotermodelle vergleichen</0>
+460|Humanoid
+461|Roboterhund
+462|Vierbeiner
+463|Inspektionsroboter
+464|Was ist der Anlass?
+465|Wir planen den Robotermoment darum herum.
+466|Firmenevent
+467|Produktlaunch
+468|Messe / Ausstellung
+469|Konferenz
+470|Hochzeit / Empfang
+471|Geburtstagsfeier
+472|Schule / Hochschule
+473|Eröffnung
+474|Festliche Feier
+475|Was soll der Roboter tun?
+476|Wählen Sie beliebig viele.
+477|Gäste begrüßen
+478|Bühnenauftritt
+479|Fotomomente
+480|Bandschnitt / Enthüllung
+481|Tanz oder Auftritt
+482|Moderation mit dem Moderator
+483|Robotik-Demo & Fragerunde
+484|Eventdetails
+485|Grobe Angaben reichen – wir legen sie gemeinsam fest.
+486|Eventdatum
+487|Vor Ort
+488|Stadt
+489|Veranstaltungsort
+490|Erwartete Gäste
+491|Ihr Name
+492|Telefon <0>(optional)</0>
+493|Sonst noch etwas? <0>(optional)</0>
+494|Datum
+495|Nicht festgelegt
+496|Wo
+497|Vor Ort
+498|Bis zu 2 Stunden
+499|Momente
+501|Wir senden Ihr Angebot per WeChat oder E-Mail, sobald Datum und Ort bestätigt sind.
+502|<0/> Buchung senden
+503|Oder rufen Sie +91 70122 30818 an
+504|Bevor Sie buchen.
+505|Was ist im Preis enthalten?<0>+</0>
+506|Der Auftritt des Roboters bei Ihrem Event mit einem Rentobots-Operator. Transport und Unterkunft werden separat nach tatsächlichem Aufwand berechnet.
+507|Reisen Sie auch außerhalb von Kerala?<0>+</0>
+508|Ja. Wir sind in Kozhikode ansässig und nehmen Buchungen in ganz Kerala und im übrigen Indien an.
+509|Wie früh sollte ich buchen?<0>+</0>
+510|Wir empfehlen, mindestens 2 Wochen im Voraus zu buchen, besonders in der Hochzeits- und Festsaison. Schreiben Sie uns für kurzfristige Termine.
+511|Kann der Roboter einem Skript folgen oder ein Kostüm tragen?<0>+</0>
+512|Beschreiben Sie Ihre Idee in den Buchungsnotizen – wir planen Bühnenmomente, Kostüme und Branding rund um Ihr Event.
+513|[Foto: D1]
+514|Wählen Sie mindestens einen Roboter, um Ihre Buchung zu beginnen.
+515|Bitte korrigieren Sie das Eventdatum, um Ihre Buchung zu senden.
+516|Humanoide Roboter mieten in Indien | Rentobots
+517|Mieten Sie humanoide Roboter und Roboterhunde für Events in ganz Indien. Buchen Sie bei Rentobots.
+518|Mieten Sie humanoide Roboter und Roboterhunde für Events und Firmenerlebnisse in ganz Indien.
+519|Robotervermietung für Events
+520|Der humanoide Roboter Pachu in traditioneller Kerala-Tracht
+521|Der Roboterhund Kuttappan läuft bei einem Event durch ein Einkaufszentrum
+522|Der humanoide Roboter Pachu in traditioneller Kerala-Tracht bei einem Fest
+523|Vierbeiner-Roboterhund D1 mit Chromgehäuse und gelben Akzenten
+524|Der humanoide Roboter Pachu im Anzug bei einem Firmenevent
+525|Der humanoide Roboter Pachu im Fußballtrikot bei einem Sportevent
+526|Foto auswählen
+527|Den Artikel von OPEN lesen (öffnet in neuem Tab)
+528|Den Artikel von WION lesen (öffnet in neuem Tab)
+529|Den Artikel von TV9 Malayalam lesen (öffnet in neuem Tab)
+530|Den Artikel von JBT News lesen (öffnet in neuem Tab)
+531|Rentobots China-Reise
+532|Mieten Sie einen Roboter.<0/><1>Begeistern Sie den Saal.</1>
+533|Buchen Sie den Humanoiden Pachu oder den Roboterhund Kuttappan für Ihren Launch, Ihre Hochzeit, Messe oder Party. Unsere Operatoren bringen den Roboter mit, gestalten die Show und bauen danach ab – von Kozhikode bis überall in Indien.
+534|<0>3</0> Roboter
+535|Humanoid + Vierbeiner
+536|Operator vor Ort
+537|Bei jeder Buchung, von Anfang bis Ende
+538|Ganz Indien
+539|Sitz in Kozhikode, Kerala
+540|Jetzt buchbar
+541|Das ist Pachu
+542|Buch mich <0>→</0>
+543|In Minuten gebucht
+544|Roboter wählen. Datum nennen. <0>Den Rest übernehmen wir.</0>
+545|Stellen Sie Ihre Buchung in etwa zwei Minuten zusammen und senden Sie sie uns. Wir bestätigen Verfügbarkeit und Ihr Angebot.
+546|Buchung starten
+547|Roboter vergleichen
+548|Bekannt aus
+549|Robomaveli machte <0>Schlagzeilen.</0>
+550|Als unser Humanoid an Onam im Forum Mall in Kochi zu Robo Maveli wurde, griffen nationale und regionale Medien die Geschichte auf.
+552|Nationales Magazin
+553|„Robo Maveli stiehlt allen die Show: KI-Humanoid erweckt König Mahabali bei Keralas Onam-Feiern zum Leben“
+554|27. Aug. 2026
+555|Artikel lesen <0>→</0>
+557|Nationale TV-Nachrichten
+558|„Von Onam-Rhythmen bis zu den Straßen von Ujjain: Indiens Robotikszene passt Humanoiden an ‚desi‘ Wurzeln an“
+559|Aug. 2026
+561|Regionale TV-Nachrichten
+562|„Robo Maveli bricht mitten im Tanz zusammen? — Viraler Moment im Forum Mall, Onam 2026“ <0>(Malayalam)</0>
+563|25. Aug. 2026
+565|Nationales Nachrichtenportal
+566|„Keralas einzigartige Onam-Feier: Video eines tanzenden Roboters im Dhoti geht viral“ <0>(Hindi)</0>
+567|Berichterstattung über den Robomaveli-Einsatz im Forum Mall, Kochi — Onam 2026
+568|Neu · Tiefgehende Reise durch die Robotik-Lieferkette
+569|Tauchen Sie in Chinas Robotik-Lieferkette ein – <0>mit uns.</0>
+570|Ein praktischer Workshop, 6S- und 7S-Robotik-Erlebnisstores, Simulations- und Teleoperationslabore und eine Mini-Zuliefermesse. Max. 15 Personen.
+571|Zur Reise →
+572|Jede Buchung enthält
+573|Sie veranstalten das Event. <0>Wir steuern den Roboter.</0>
+574|Geschulter Operator
+575|Ein Rentobots-Operator steuert den Roboter während des gesamten Auftritts – sicher und auf den Punkt.
+576|Transport inklusive Organisation
+577|Wir bringen den Roboter zu Ihrem Veranstaltungsort. Reise und Unterkunft werden nach tatsächlichem Aufwand berechnet, mehr nicht.
+578|Showplanung
+579|Wir planen Auftritt, Bühnenmoment und Fotozeit vorab mit Ihrem Moderator oder Eventteam.
+580|Aufbau & Abbau
+581|Wir kommen früh, testen alles vor Ort und bauen danach ab – keine Arbeit für Ihr Team.
+582|Ihre Gäste werden sich an <0>den Roboter erinnern.</0>
+583|+91 70122 30818 anrufen
+584|Robotergestützte Inspektionslösungen | Industrierobotik | Rentobots
+585|Entdecken Sie robotergestützte Inspektionslösungen für Industrieumgebungen, Anlagenüberwachung und Automatisierung. Fortschrittliche Robotikanwendungen mit Rentobots.
+586|Robotergestützte Inspektionslösungen | Rentobots
+587|Entdecken Sie fortschrittliche robotergestützte Inspektionsanwendungen.
+588|Inspektionsroboter, ein Vierbeiner für Inspektionsrunden in Anlagen
+589|Fehler in der Anlage einbauen
+590|Hallenplan mit der Route des Roboters
+591|Jetzt buchen
+592|<0>Robotermodelle</0> / <1>Inspektionsroboter</1>
+593|Inspektionsrunden auf vier Beinen.
+594|Mieten Sie unseren vierbeinigen Inspektionsroboter mit einem geschulten Rentobots-Operator. Er läuft Ihre Anlagenroute ab, erfasst jedes Manometer, jedes Ventil, jede Schalttafel und jede Brandschutztür mit der Kamera, markiert Auffälliges und übergibt Ihnen noch am selben Tag einen Bericht.
+595|Pilottag buchen
+596|Eine Runde ansehen ↓
+597|<0></0>Sammler PT-04 · 6,8 bar
+598|<0></0>Ventil V-13 · Geschlossen
+599|<0></0>Brandschutztür B2 · Offen

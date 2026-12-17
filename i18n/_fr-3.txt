@@ -1,0 +1,289 @@
+600|<0></0>Moteur M3 · 71 °C
+601|Les mesures affichées sont des exemples. Les contrôles thermiques nécessitent la caméra thermique.
+602|Jour, semaine ou mois
+603|Louez pour un pilote ou un arrêt technique complet
+604|Essayez
+605|Composez la ronde. Regardez-la se dérouler.
+606|Choisissez les points de contrôle, provoquez une panne dans l'usine si vous voulez et appuyez sur Lancer. Le robot parcourt l'itinéraire et remplit le rapport au fur et à mesure.
+607|Points de contrôle
+608|Lancer la ronde
+609|Rapport de ronde
+610|Prêt
+611|Appuyez sur Lancer pour démarrer la ronde.
+612|Ce qu'il fait sur site
+613|Une ronde, étape par étape.
+614|Chaque contrôle alimente le même rapport. Tout ce qui est urgent part immédiatement à votre équipe, pas à la fin du poste.
+615|Qui le loue
+616|Pour les sites qui fonctionnent par rondes.
+617|Location
+618|Louez-le selon le fonctionnement de votre site.
+619|Aucun robot à acheter, aucune équipe à former. Vous obtenez le robot et les personnes qui le pilotent.
+620|Transport et installation
+621|Repérage de l'itinéraire avec votre équipe sécurité
+622|Archives photo et vidéo
+623|Plus de Rentobots
+624|Une flotte, plusieurs métiers.
+625|Événements et lancements
+626|Pachu l'humanoïde et nos chiens robots en tête d'affiche, entièrement pilotés par notre équipe.
+627|Découvrir les événements →
+628|Ateliers et académie
+629|Ateliers pratiques d'opérateur de robots et programmes de robotique pour les universités.
+630|Voir les programmes →
+631|Développement sur mesure
+632|Téléopération, capture de mouvement, jeux de données et R&D pour votre propre projet robotique.
+633|Parlons-en →
+634|Les questions des sites
+635|Dites-nous ce que vous devez inspecter.
+636|Envoyez-nous le type de site, sa localisation et les contrôles que vous faites aujourd'hui. Nous reviendrons avec un plan d'itinéraire et des dates.
+637|Nous écrire
+639|Des robots pour l'événementiel, l'éducation et l'industrie. Kozhikode · Hyderabad.
+640|Industrie
+641|Événements
+642|Quadrupède D1
+643|Humanoïde Pachu
+644|Chien robot
+645|Contact
+646|Réserver un robot
+647|Programme partenaires
+648|© 2026 Rentobots. Tous droits réservés.
+649|Devenez partenaire robotique | Rentobots
+650|Associez-vous à Rentobots pour explorer des opportunités d'affaires en robotique, des collaborations, le déploiement de robots et des expériences technologiques innovantes.
+651|Devenez partenaire robotique | Rentobots
+652|Découvrez les partenariats et collaborations en robotique.
+653|Pachu, le robot humanoïde dans lequel les partenaires peuvent investir
+654|Kuttappan, le chien robot dans lequel les partenaires peuvent investir
+655|Pachu, un humanoïde Rentobots
+656|Formule de partenariat
+657|Robots qui vous intéressent
+658|ex. Kerala
+659|Chef d'entreprise, investisseur, société d'événementiel…
+660|Possédez les robots. <0>Nous gérons l'activité.</0>
+661|Investissez dans des robots pour votre ville ou votre région, et Rentobots s'occupe de tout le reste : approvisionnement, installation, opérateurs formés, réservations, marketing et maintenance. Vous touchez une part de chaque réservation sur votre territoire.
+662|Demander un territoire
+663|Comparer les formules
+664|Partenaire ville
+665|Territoire exclusif de 80 km
+666|Partenaire régional
+667|Droits exclusifs sur toute la région
+668|Entièrement géré
+669|Aucune expérience en robotique requise
+670|Cam 01 · En direct
+671|<0></0>Pachu · En ligne
+672|Cam 02 · En direct
+673|<0></0>Kuttappan · En ligne
+674|De la candidature à la <0>première réservation.</0>
+675|Un parcours simple en cinq étapes. Vous investissez et supervisez ; nous exploitons.
+676|Candidater
+677|Indiquez-nous votre ville ou région et la formule qui vous intéresse.
+678|Vérification du territoire
+679|Nous confirmons que votre zone est disponible et partageons la demande locale et un business plan.
+680|Contrat
+681|Territoire, robots, partage des revenus et responsabilités sont signés dans un seul contrat de partenariat.
+682|Approvisionnement et installation des robots
+683|Rentobots se procure les robots, les installe et affecte des opérateurs formés.
+684|Lancement et revenus
+685|Les réservations démarrent sur votre territoire. Vous recevez relevés et versements mensuels.
+686|Formule de partenariat
+687|Choisissez votre <0>territoire.</0>
+688|Deux façons de devenir partenaire. Les deux sont entièrement gérées par Rentobots ; la différence tient à la taille du territoire et de la flotte.
+689|Rayon de 80 km
+690|Le plus choisi
+691|Pour les particuliers et commerces locaux qui veulent posséder des robots dans leur ville.
+692|<0></0>Droits exclusifs dans un rayon de 80 km autour de votre ville
+693|<0></0>Commencez avec un humanoïde, un chien robot ou les deux
+694|<0></0>Réservations d'événements, centres commerciaux, universités et marques de votre zone
+695|<0></0>Opérateurs, maintenance et marketing Rentobots inclus
+696|<0></0>Possibilité de passer partenaire régional si disponible
+697|Candidater comme partenaire ville
+698|Toute la région
+699|Pour les investisseurs prêts à bâtir une flotte multi-robots et un pôle régional sur toute une région.
+700|<0></0>Droits Rentobots exclusifs sur toute votre région
+701|<0></0>Une flotte plus grande, multi-robots
+702|<0></0>Priorité sur les contrats d'entreprise et institutionnels régionaux
+703|<0></0>Équipe d'opérateurs dédiée et coordination régionale
+704|Candidater comme partenaire régional
+705|Comparer
+706|Territoire
+707|Dans un rayon de 80 km autour de votre ville
+708|Toute la région
+709|Exclusivité
+710|Exclusive dans votre rayon
+711|Exclusive sur toute la région
+712|Flotte
+713|Flotte de départ
+714|Flotte multi-robots
+715|Opérateurs
+716|Opérateurs Rentobots affectés
+717|Équipe régionale d'opérateurs dédiée
+718|Réservations
+719|Événements locaux, centres commerciaux, universités
+720|Plus contrats d'entreprise et institutionnels régionaux
+721|Maintenance et marketing
+722|Inclus
+723|Partage des revenus
+724|[Selon le contrat]
+725|Idéal pour
+726|Particuliers et commerces locaux
+727|Investisseurs bâtissant une activité régionale
+728|Qui fait quoi
+729|Vous investissez. <0>Nous exploitons.</0>
+730|Vous
+731|<0></0>Investissez dans les robots de votre territoire
+732|<0></0>Partagez vos contacts et pistes locales (facultatif)
+733|<0></0>Faites le point chaque mois avec nous
+734|<0></0>Représentez Rentobots dans votre communauté
+735|<0></0>Approvisionnement et importation des robots via notre équipe en Chine
+736|<0></0>Installation, tests et mise en service sécurisée
+737|<0></0>Opérateurs de robots formés et certifiés à chaque réservation
+738|<0></0>Tarifs, réservations et contrats clients
+739|<0></0>Marketing : site web, réseaux sociaux, presse et campagnes
+740|<0></0>Maintenance, réparations et mises à jour logicielles
+741|<0></0>Rapports mensuels de réservations et versements
+742|Là où vos robots rapportent
+743|Chaque réservation sur votre territoire <0>compte.</0>
+744|Vos robots sont réservés via Rentobots sur tous nos marchés : la même demande qui occupe nos propres robots.
+745|Événements et célébrations
+746|Mariages, anniversaires, fêtes et événements d'entreprise sur tout votre territoire.
+747|Centres commerciaux et activations de marque
+748|Lancements de produits, déambulations en centre commercial et campagnes de marque.
+749|Universités et écoles
+750|Programmes sur campus, salons technologiques et ateliers de robotique.
+751|Salons et inaugurations
+752|Animations de stand, coupures de ruban et ouvertures de showroom.
+753|<0>À noter :</0> les revenus dépendent des réservations sur votre territoire et ne sont pas garantis. Nous partageons des données de demande locale et un business plan avant votre investissement, et chaque condition figure dans le contrat de partenariat.
+754|Vérifiez votre <0>territoire.</0>
+755|Les territoires sont exclusifs et attribués selon le principe du premier arrivé, premier servi. Remplissez quelques informations et envoyez-les-nous : nous vous répondrons avec les disponibilités et la suite.
+756|Partenaire ville · 80 km
+757|Robots qui vous intéressent
+758|Quadrupède (D1)
+759|Pas encore décidé
+760|Votre nom
+761|Région
+762|Votre profil
+763|<0/>Envoyer la candidature
+764|Sans engagement. Nous confirmerons la disponibilité avant tout contrat.
+765|Avant d'investir.
+766|Faut-il une expérience en robotique ?<0>+</0>
+767|Non. Rentobots fournit des opérateurs formés, gère chaque réservation et entretient les robots. Vous n'avez rien à piloter vous-même.
+768|Qu'est-ce que le territoire de 80 km exactement ?<0>+</0>
+769|En tant que partenaire ville, vous obtenez les droits Rentobots exclusifs dans un rayon de 80 km autour de la ville choisie. Les réservations dans cette zone vont d'abord à vos robots.
+770|Qu'obtient un partenaire régional ?<0>+</0>
+771|Les droits Rentobots exclusifs sur toute la région, une flotte plus grande, une équipe d'opérateurs dédiée et la priorité sur les contrats d'entreprise et institutionnels régionaux.
+772|Comment suis-je rémunéré ?<0>+</0>
+773|Vous percevez une part convenue des revenus des réservations effectuées par vos robots, avec relevés et versements mensuels. La part exacte est fixée dans votre contrat de partenariat.
+774|Les revenus sont-ils garantis ?<0>+</0>
+775|Non. Les revenus dépendent des réservations sur votre territoire. Nous partageons avec vous des données de demande locale et un business plan avant votre investissement.
+776|À qui appartiennent les robots ?<0>+</0>
+777|À vous. La propriété, l'exploitation et les responsabilités sont clairement définies dans le contrat de partenariat.
+778|Puis-je passer de partenaire ville à partenaire régional ?<0>+</0>
+779|Oui, si le territoire régional est disponible. Les partenaires ville ont la priorité pour évoluer dans leur région.
+780|Amenez Rentobots <0>dans votre ville.</0>
+781|Produits robotiques avancés | Rentobots
+782|Découvrez des produits et plateformes robotiques avancés pour les entreprises, l'éducation, la recherche et l'industrie avec Rentobots.
+783|Produits robotiques avancés | Rentobots
+784|Découvrez les produits et plateformes robotiques de Rentobots.
+785|Catalogue produits
+786|Rechercher des robots : essayez « nettoyage », « Dobot » ou « charge utile »
+787|Rechercher des produits
+788|Filtrer les produits
+789|Robot Unitree G1 EDU U8
+790|Caractéristiques clés
+791|Robot Unitree G1 EDU U7
+792|Robot Unitree G1 EDU U6
+793|Robot Unitree G1 EDU U5
+794|Robot Unitree G1 EDU U4
+795|Humanoïde Unitree G1 cuisinant avec une poêle
+796|Robot Unitree G1 EDU U2
+797|Robot Unitree G1 EDU U1
+798|Robot Unitree G1
+799|Robot humanoïde Unitree R1 blanc et bleu
+800|Robot humanoïde grandeur nature Unitree H2
+801|Humanoïde Unitree H1-2 marchant en extérieur
+802|Humanoïde Unitree H1 gardant l'équilibre pendant qu'une personne lui donne un coup de pied
+803|Chiens robots pompiers rouges alignés à côté de camions et de pompiers
+804|Robot quadrupède industriel Unitree B2 transportant une charge sur des rochers
+805|Robot quadrupède industriel à roues et pattes Unitree B2-W
+806|Robot quadrupède Unitree A2 portant un sac sur un sentier forestier
+807|Robot quadrupède compact Unitree AS2 sur des rochers
+808|Robot Unitree Go2 EDU U3
+809|Robot Unitree Go2 EDU U2
+810|Robot Unitree Go2 EDU U1
+811|Chien robot Unitree Go2 traversant un ruisseau rocailleux
+812|Chien robot Unitree Go2 marchant sur l'herbe à côté d'une personne
+813|Chien robot à roues et pattes Unitree Go2-W traversant le désert
+814|Bras robotique six axes Unitree Z1
+815|Deux bras robotiques Unitree D1-T sur une table, l'un déplacé à la main pour téléopérer l'autre
+816|Bras robotique de bureau Dobot Magician avec pince
+817|Bras robotique de bureau léger Dobot Magician Lite
+818|Cobot de bureau six axes Dobot Magician E6
+819|Bras robotique de bureau compact Dobot MG400
+820|Robot SCARA Dobot M1 Pro
+821|Robot collaboratif six axes Dobot CR3A
+822|Robot collaboratif six axes Dobot CR5A
+823|Robot collaboratif six axes Dobot CR7A
+824|Robot collaboratif six axes Dobot CR10A
+825|Robot collaboratif six axes Dobot CR12A
+826|Robot collaboratif six axes Dobot CR16A
+827|Robot collaboratif six axes Dobot CR20A
+828|Robot collaboratif forte charge Dobot CR30H
+829|Cobot de service compact Dobot Nova 2
+830|Cobot de service Dobot Nova 5
+831|Robot de nettoyage professionnel PUDU CC1
+832|Robot de nettoyage PUDU CC1 Pro avec sa station
+833|Grand robot autolaveur PUDU BG1
+834|Robot autolaveur compact PUDU ET1
+835|Balayeuse robotique PUDU MT1
+836|Balayeuse robotique d'extérieur PUDU MT1 Max
+837|Robot de service PUDU BellaBot à tête de chat
+838|Robot de service PUDU BellaBot Pro avec écran publicitaire
+839|Robot de livraison fermé PUDU FlashBot Max
+840|Robot de livraison industriel PUDU T600 transportant des cartons
+841|Robot de manutention de palettes PUDU MP2000
+842|Tondeuse robotique professionnelle PUDU GT5
+843|Petit robot compagnon de bureau Eilik
+844|Robot animal de compagnie IA de bureau EMO portant un casque
+845|Robot EMO Go Home avec sa station de recharge
+846|Robot animal de compagnie familial Loona Petbot
+847|Compagnon de bureau IA Loona Deskmate tenant un téléphone
+848|Robot mobile tout-terrain Versor AMR-200 transportant une caisse dans une usine
+849|Des robots pour le travail, <0>la recherche et la salle de classe.</0>
+850|<0>59</0> robots : humanoïdes, chiens robots, cobots et robots de service pour le nettoyage, la livraison et plus encore. Dites-nous ce qu'il vous faut et nous vous aiderons à choisir, puis à livrer, installer et assurer le support.
+851|<0/> <1/> <2>Appuyez sur <3>/</3></2>
+852|Effacer
+853|Tous <0>(59)</0>
+854|Humanoïdes <0>(13)</0>
+855|Quadrupèdes <0>(11)</0>
+856|Cobots et bras <0>(17)</0>
+857|Nettoyage <0>(6)</0>
+858|Livraison <0>(5)</0>
+859|Tonte <0>(1)</0>
+860|Compagnons <0>(5)</0>
+861|AMR et transporteurs <0>(1)</0>
+862|Affichage des 59 produits
+863|Aucun robot ne correspond à <0></0>. Essayez un autre mot ou <1>demandez-nous</1> : nous trouvons des robots au-delà de cette liste.
+865|G1 EDU équipé de mains Revo 2 à cinq doigts avec capteurs tactiles, pour la recherche en manipulation fine.
+866|Mains à 5 doigts
+867|Capteurs tactiles
+868|Jusqu'à 43 DDL
+869|Demander un devis <0>→</0>
+871|G1 EDU avec mains Revo 2 à cinq doigts, sans capteurs tactiles : des mains performantes à moindre coût.
+872|Genou 120 N·m
+874|G1 EDU avec mains dextres Inspire à cinq doigts et capteurs tactiles sur toute la main.
+875|Inspire 5 doigts
+877|G1 EDU avec mains dextres Inspire à cinq doigts pour la préhension et la manipulation.
+878|Charge de bras 3 kg
+880|G1 EDU avec mains Dex3-1 à trois doigts à contrôle d'effort, avec capteurs tactiles.
+881|Mains Dex3-1
+882|Contrôle d'effort
+884|G1 EDU avec mains Dex3-1 à trois doigts à contrôle d'effort, sans capteurs tactiles.
+886|Grande amplitude articulaire et degrés de liberté supplémentaires pour la recherche en apprentissage par imitation et par renforcement.
+887|23–43 DDL
+888|Option de calcul Orin
+890|Le G1 EDU de base pour le développement, avec options de mains à trois doigts et articulations supplémentaires au poignet et à la taille.
+891|1,32 m de haut
+892|Environ 35 kg
+893|SDK ouvert
+895|Un humanoïde compact avec caméra de profondeur et LiDAR 3D : la plateforme de notre propre humanoïde, Pachu.
+896|1,32 m · 35 kg
+897|23 DDL
+898|Environ 2 h d'autonomie

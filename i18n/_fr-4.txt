@@ -1,0 +1,250 @@
+900|Un humanoïde léger et agile avec caméra binoculaire et réseau de quatre micros : une entrée abordable dans les humanoïdes.
+901|1,23 m · 29 kg
+902|26 DDL
+903|Environ 1 h d'autonomie
+905|L'humanoïde grandeur nature d'Unitree, environ 1,8 m, conçu pour la recherche en IA incarnée, les démonstrations en direct et les usages multiples.
+906|1,82 m de haut
+907|31 DDL
+908|Environ 3 h d'autonomie
+910|Le H1 grandeur nature amélioré, avec bras à 7 DDL et jambes à 6 DDL pour la manipulation et les tâches polyvalentes.
+911|1,78 m · 70 kg
+912|27 DDL
+913|Jambes 360 N·m
+915|Un humanoïde grandeur nature conçu pour la vitesse et la stabilité, annoncé par Unitree à 3,3 m/s en marche.
+916|1,80 m · 47 kg
+917|Articulations 360 N·m
+918|Quadrupède de lutte contre l'incendie
+919|Un robot pompier à pattes qui porte une lance à eau ou à mousse dans la chaleur, la fumée et les décombres, là où il est dangereux d'envoyer des équipes.
+920|Débit de 40 L/s
+921|Portée de 60 m
+922|Eau ou mousse
+924|Quadrupède industriel robuste pour l'inspection de centrales, les interventions d'urgence et le travail en extérieur difficile.
+925|Charge de 120 kg à l'arrêt
+926|Autonomie de 4 à 6 h
+928|Version à roues et pattes du B2 : rapide sur terrain plat, il monte toujours escaliers, pentes et décombres.
+929|Jusqu'à 15 km/h
+930|Environ 30 km d'autonomie
+932|Quadrupède industriel de taille moyenne et plateforme de développement ouverte pour la logistique, l'inspection et le sauvetage.
+933|Charge de 100 kg à l'arrêt
+935|Plus de 5 h d'autonomie, environ 20 km
+937|Quadrupède industriel compact avec plateforme ouverte pour développeurs : facile à transporter, conçu pour l'extérieur.
+938|Environ 20 kg
+939|Jusqu'à 65 kg de charge à l'arrêt
+942|La configuration Go2 EDU la plus haute, améliorée par rapport au U2 pour les projets exigeants de recherche et d'autonomie.
+943|Jusqu'à 5 m/s
+944|Charge max. 12 kg
+945|Autonomie de 2 à 4 h
+947|Un cran au-dessus du U1, avec plus de performances pour les labos menant des travaux de perception et de navigation plus lourds.
+948|LiDAR 4D
+950|Le Go2 EDU d'entrée de gamme avec accès complet au SDK, idéal pour les cours de programmation, les labos universitaires et l'enseignement pratique de la robotique.
+951|Batterie de 15 000 mAh
+952|2 à 4 h d'autonomie
+954|Ajoute un processeur 8 cœurs embarqué et plus de vitesse que l'Air. Agile, réactif et très apprécié du public lors des événements.
+955|Jusqu'à 3,5 m/s
+956|Charge de 8 kg
+957|Processeur 8 cœurs
+959|L'entrée la plus légère dans la robotique à pattes : un chien robot de 15 kg avec LiDAR 4D pour les démos, la sensibilisation et les premiers projets.
+960|Jusqu'à 2,5 m/s
+961|Charge de 7 kg
+963|Go2 à roues et pattes sur pneus de 7 pouces : il roule vite en terrain dégagé et enjambe les obstacles.
+964|Hybride roues-pattes
+965|16 articulations
+966|Autonomie de 1,5 à 3 h
+967|Cobot
+968|Bras Unitree Z1
+969|Un bras six axes à monter sur chiens robots ou établis, pour la préhension-dépose, la logistique et la recherche.
+970|6 axes
+971|Charge de 2 à 3 kg
+972|Portée de 740 mm
+973|Bras Unitree D1-T
+974|Un bras six axes léger avec pince, utilisé par paires pour la téléopération et la collecte de données d'apprentissage robotique.
+975|6 axes + pince
+976|Charge de 500 g
+977|Portée de 670 mm
+979|Bras robotique de bureau 4 axes pour les labos STEM : préhension-dépose, dessin, gravure laser et impression 3D.
+980|Portée de 320 mm
+981|Répétabilité ±0,2 mm
+983|Bras robotique de bureau léger conçu pour les salles de classe et les premiers cours de robotique.
+984|Charge de 250 g
+985|Portée de 340 mm
+986|4 axes
+988|Cobot de bureau six axes pour écoles d'ingénieurs, labos de recherche et centres de formation.
+989|Charge de 750 g
+990|Portée de 450 mm
+991|Répétabilité ±0,1 mm
+993|Cobot de bureau compact 4 axes pour la production en petites séries, l'automatisation de labo et les tests.
+994|Charge de 500 g (750 g max.)
+995|Portée de 440 mm
+996|Répétabilité ±0,05 mm
+998|Robot SCARA pour l'assemblage et la manutention rapides et précis dans l'industrie légère.
+999|Charge de 1,5 kg
+1000|Portée de 400 mm
+1001|Répétabilité ±0,02 mm
+1003|Cobot six axes léger de la série CRA de Dobot pour l'assemblage, les tests et l'automatisation de labo.
+1004|Charge de 3 kg
+1005|Portée de 620 mm
+1007|Cobot six axes polyvalent pour la préhension-dépose, le vissage et le chargement de machines.
+1008|Charge de 5 kg
+1009|Portée de 900 mm
+1011|Cobot six axes à portée compacte pour cellules de travail et lignes de production chargées.
+1012|Portée de 800 mm
+1014|Cobot six axes à grande portée de 1,3 m pour le chargement de machines et la manutention de grandes pièces.
+1015|Charge de 10 kg
+1016|Portée de 1300 mm
+1017|Répétabilité ±0,03 mm
+1019|Cobot six axes pour manipuler pièces et outils plus lourds sur la ligne de production.
+1020|Charge de 12 kg
+1021|Portée de 1200 mm
+1023|Cobot six axes forte charge à portée compacte de 1 m pour la manutention lourde.
+1024|Charge de 16 kg
+1025|Portée de 1000 mm
+1027|Cobot six axes robuste avec portée de 1,7 m pour la palettisation et les charges importantes.
+1028|Charge de 20 kg
+1029|Portée de 1700 mm
+1031|Cobot forte charge conçu pour la palettisation et la manutention dans les usines exigeantes.
+1032|Charge de 30 kg
+1033|Portée de 1800 mm
+1035|Cobot compact pour l'automatisation de restaurants, cafés et commerces.
+1036|Charge de 2 kg
+1037|Portée de 625 mm
+1039|Cobot de service à contrôle d'effort pour des tâches comme le massage, le commerce et le travail de labo.
+1040|Portée de 850 mm
+1041|Robot de nettoyage
+1043|Robot de nettoyage professionnel 4 en 1 : balaie, lave, aspire et serpille bureaux, centres commerciaux, hôpitaux et écoles.
+1044|Aspiration 17 000 Pa
+1045|5 h de lavage
+1047|Nettoyeur 4 en 1 doté d'IA pour grandes surfaces professionnelles, avec lavage ciblé par IA et station en option.
+1048|Jusqu'à 3000 m²/h (mode ciblé)
+1049|Batterie 50 Ah
+1051|Grand autolaveur doté d'IA pour vastes surfaces professionnelles : balaie et lave en un seul passage.
+1052|Jusqu'à 2000 m²/h
+1053|Réservoir d'eau propre de 75 L
+1054|Jusqu'à 7,5 h
+1056|Autolaveur compact pour allées étroites et nettoyage pendant les heures d'ouverture.
+1057|Jusqu'à 1,0 m/s
+1058|2,5 à 4 h d'autonomie
+1060|Balayeuse robotique dotée d'IA pour les débris secs dans les grands sites comme entrepôts, usines et parkings.
+1061|Jusqu'à 1800 m²/h
+1062|4 à 8 h d'autonomie
+1063|Jusqu'à 1,2 m/s
+1065|Balayeuse IA d'extérieur et semi-extérieur avec perception 3D pour campus, places et parkings.
+1066|Jusqu'à 2200 m²/h
+1067|5 à 10 h d'autonomie
+1068|Robot de livraison
+1070|Sympathique robot de service à tête de chat qui porte des plateaux dans les restaurants et hôtels.
+1071|Charge de 40 kg (10 kg/plateau)
+1072|Autonomie de 13 h
+1074|Robot de livraison avec écrans frontaux publicitaires : pour restaurants, commerces et événements.
+1075|Autonomie de 11 h
+1076|Écrans 10,1″ + 18,5″
+1078|Robot de livraison multi-étages pour hôtels et bureaux, y compris itinéraires semi-extérieurs.
+1079|10 kg par compartiment
+1080|Autonomie de 9 h
+1081|Recharge en 4 h
+1083|AMR industriel forte charge pour déplacer des marchandises dans entrepôts et usines, entre étages par ascenseur.
+1084|Charge de 600 kg
+1085|Autonomie de 12 h
+1087|Robot de manutention de palettes doté d'IA pour entrepôts et lignes de production.
+1088|Charge de 2000 kg
+1089|Hauteur de levage 200 mm
+1090|Autonomie de 12 h (à vide)
+1091|Tondeuse
+1093|Tondeuse robotique professionnelle pour grandes pelouses comme terrains de sport et parcs : tond et ramasse l'herbe.
+1094|Largeur de coupe 1,52 m
+1095|Jusqu'à 8000 m²/h
+1096|8 à 10 h d'autonomie
+1097|Robot compagnon
+1099|Petit robot compagnon de bureau aux émotions expressives et à la personnalité espiègle.
+1100|13,3 cm de haut
+1101|Autonomie de 1,5 h
+1103|Robot animal de compagnie IA de bureau avec plus de 1000 expressions et mouvements, qui réagit à vous.
+1104|Reconnaissance faciale
+1105|Plus de 10 capteurs
+1106|Caméra HD
+1108|EMO avec station : il retourne seul se recharger et se déplace dans une zone définie.
+1109|Recharge autonome
+1110|Limite de zone Home Fence
+1111|Écran matriciel LED
+1113|Robot animal de compagnie familial avec jeux et chat IA, qui reconnaît les membres de la famille.
+1114|2 h de jeu
+1115|Capteur 3D ToF
+1117|Compagnon de bureau IA qui tient votre iPhone avec MagSafe et aide pour les synthèses et les relances.
+1118|Mouvement 3 axes
+1119|Recharge Qi2 15 W
+1120|iPhone 12 ou plus récent
+1121|Robot mobile (AMR)
+1123|Un robot mobile tout-terrain 4x4 robuste conçu comme transporteur. Il déplace jusqu'à 175 kg de poste en poste en usine et évolue en extérieur sur pistes accidentées, pentes et passages étroits.
+1124|Charge de 175 kg
+1125|7 h d'autonomie
+1126|10 km/h max.
+1127|Pente de 30°
+1128|Étanche IP67
+1129|700 mm de large
+1130|Unitree, Go2, G1, H1, R1, Z1 et D1 sont des produits et marques d'Unitree Robotics. Images produits avec l'aimable autorisation d'Unitree Robotics. Les caractéristiques sont celles du fabricant et peuvent varier selon la configuration : demandez-nous la fiche technique actuelle.
+1131|Vous ne savez pas quel robot choisir ? <0>Demandez-nous.</0>
+1132|Expérience robotique sur le campus pour les universités | Rentobots
+1133|Faites venir des robots humanoïdes et des expériences robotiques interactives sur votre campus. Initiez les étudiants aux technologies robotiques émergentes avec Rentobots.
+1134|Expérience robotique sur le campus | Rentobots
+1135|Faites venir des expériences robotiques interactives sur votre campus.
+1136|Fil d'Ariane
+1137|Robot utilisé dans le programme Expérience campus
+1139|Expérience campus
+1140|Découvrir
+1141|Un vrai humanoïde sur la scène de votre campus.
+1142|Un programme de 3 heures qui amène Pachu, notre humanoïde G1 EDU, sur votre campus pour une démonstration en direct, une introduction à la robotique humanoïde et une séance technique de questions ouverte. Le moyen le plus rapide de susciter l'intérêt dans tous les départements.
+1143|Demander une proposition
+1144|Voir les modules
+1145|3 heures
+1146|Groupe
+1147|100 à 300 étudiants
+1148|Format
+1149|Amphithéâtre / scène
+1151|Modules du programme
+1152|Le déroulé, étape par étape.
+1153|Partie 1
+1154|La robotique humanoïde aujourd'hui
+1155|Ce que sont les robots humanoïdes, où va le secteur et comment ils sont utilisés, avec une présentation de la plateforme Pachu.
+1156|Partie 2
+1157|Pachu en direct
+1158|Une démonstration en direct de marche, de gestes, de mouvements de mains et de comportements robotiques programmés.
+1159|Partie 3
+1160|Interaction avec l'IA
+1161|Pachu répond grâce à la conversation par IA et à l'interaction vocale, montrant comment les modèles de langage se connectent à un robot physique.
+1162|Partie 4
+1163|Questions techniques
+1164|Étudiants et enseignants posent leurs questions directement à l'équipe robotique de Rentobots.
+1165|Conçu pour tout le campus.
+1166|Ouvert à tous les départements. Idéal comme moment de lancement, tête d'affiche d'un salon technologique ou première étape avant un programme plus approfondi.
+1167|Informatique / TI
+1168|IA et ML / Science des données
+1169|Robotique et automatisation
+1170|Électronique et communications
+1171|Génie électrique
+1172|Génie mécanique
+1173|Mécatronique
+1174|Résultats
+1175|Ce que les participants en retirent.
+1176|<0></0>Un engouement pour la robotique sur tout le campus
+1177|<0></0>Un premier regard à l'intérieur d'une plateforme humanoïde commerciale
+1178|<0></0>Des étudiants motivés pour aller plus loin, repérés pour le programme suivant
+1179|<0></0>Une recommandation claire pour la prochaine étape de votre établissement
+1180|Protocole de sécurité et de fonctionnement
+1181|La sécurité avant tout, toujours.
+1182|<0></0>Les robots restent en permanence sous la supervision de personnel Rentobots formé.
+1183|<0></0>Les participants suivent les instructions de l'opérateur du robot.
+1184|<0></0>Un périmètre contrôlé est maintenu autour du robot ; contact uniquement sur instruction.
+1185|<0></0>Le temps de fonctionnement dépend de la batterie, de l'activité et des conditions ; des pauses de recharge sont prévues.
+1186|<0></0>Rentobots peut interrompre toute activité si la sécurité du robot ou des participants est en jeu.
+1187|Ce que fournit votre établissement
+1188|Exigences du campus.
+1189|Une salle intérieure adaptée
+1190|Une alimentation électrique fiable
+1191|Internet haut débit / Wi-Fi
+1192|Vidéoprojecteur ou écran LED
+1193|Système audio
+1194|Tables pour les sessions techniques
+1195|Zone de démonstration contrôlée
+1196|Enseignant coordinateur et coordination des étudiants
+1197|Accès adapté pour le matériel robotique
+1198|Étape suivante du parcours
+1199|Immersion en robotique humanoïde →
