@@ -22,6 +22,10 @@ h2 .i18n-en{font-size:max(12px,.42em);letter-spacing:0;margin-top:.45em}
 .rb-lang .rb-dd-btn{gap:6px;color:#E6E6E6}
 .rb-lang .rb-dd-menu{left:auto;right:-12px;min-width:170px}
 .rb-nav .rb-lang .rb-dd-menu a[aria-current]{color:rgb(63,193,255) !important}
+/* Right-to-left (Arabic): keep English subtitle punctuation at the end, and no letter-spacing on Arabic (it breaks the joined letters) */
+html[dir="rtl"] .i18n-en::before,html[dir="rtl"] .i18n-en::after{content:"\200E"}
+html[dir="rtl"] .i18n-t{letter-spacing:0 !important;font-family:'Inter','Segoe UI',Tahoma,'Noto Sans Arabic','Geeza Pro',system-ui,sans-serif !important}
+html[dir="rtl"] .rb-dd-btn .i18n{text-align:right}
 html[dir="rtl"] .rb-lang .rb-dd-menu{right:auto;left:-12px}
 
 /* Language list (mobile menu) */

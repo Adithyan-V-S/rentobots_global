@@ -292,7 +292,7 @@ export function localize(html: string, page: string, code: string) {
       const en = html.slice(u.start, u.end)
       const out = u.option
         ? `${escText(t.replace(/<\/?\d+\/?>/g, ''))} · ${en}`
-        : `<span class="i18n"><span class="i18n-t">${rebuild(t, u.tags)}</span><span class="i18n-en" lang="en" aria-hidden="true">${en.replace(/\sid="[^"]*"/g, '').replace(/<svg[\s\S]*?<\/svg>/g, '').replace(/<img\b[^>]*>/g, '')}</span></span>`
+        : `<span class="i18n"><span class="i18n-t">${rebuild(t, u.tags)}</span><span class="i18n-en" lang="en" aria-hidden="true">${en.replace(/\sid="[^"]*"/g, '').replace(/<svg[\s\S]*?<\/svg>/g, '').replace(/<img\b[^>]*>/g, '').replace(/(<\/|<br\b)/g, '&lrm;$1')}</span></span>`
       html = html.slice(0, u.start) + out + html.slice(u.end)
     }
     // Page title and descriptions (for search engines and link previews).
@@ -344,6 +344,6 @@ export function localize(html: string, page: string, code: string) {
   html = html.replace(/(<nav class="rb-nav"[\s\S]*?)(<a class="rb-btn")/g, `$1${menus.desktop}\n$2`)
   html = html.replace(/(<nav aria-label="Mobile menu"[\s\S]*?)(<a class="rb-btn")/g, `$1${menus.mobile}\n$2`)
 
-  html = html.replace('</head>', '<link rel="stylesheet" href="/assets/css/global.css?v=1">\n</head>')
+  html = html.replace('</head>', '<link rel="stylesheet" href="/assets/css/global.css?v=2">\n</head>')
   return html
 }

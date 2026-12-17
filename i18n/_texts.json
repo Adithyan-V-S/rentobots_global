@@ -2140,7 +2140,7 @@
   ".rb-filter",
   ".rb-prod",
   "products",
-  "span",
+  "span[style]",
   "result",
   "results",
   "for u201c",
