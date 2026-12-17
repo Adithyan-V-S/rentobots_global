@@ -14,9 +14,9 @@
 <meta property="og:url" content="https://www.rentobots.com/inspection">
 <meta property="og:image" content="https://www.rentobots.com/assets/img/d1-white.jpg">
 <meta name="theme-color" content="#060a14">
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
 <style>
 /* VOICE: premium, technician-plain — names the job, never oversells.
    IDEA: an inspection round sheet that the robot fills in as it walks.
@@ -125,7 +125,7 @@ footer h4{color:var(--ink);font:600 15px Sora,sans-serif;margin:0 0 10px}footer 
 </head>
 <body>
 <nav aria-label="Main">
-  <a class="logo" href="index.html" aria-label="Rentobots home"><img src="assets/img/rentobots-logo.webp" alt="Rentobots" width="155" height="28"></a>
+  <a class="logo" href="index.html" aria-label="Rentobots home"><img src="/assets/img/rentobots-logo.webp" alt="Rentobots" width="155" height="28"></a>
   <div class="links"><a class="on" href="robot-models.html">Robots</a><a href="applications.html">Solutions</a><a href="services.html">Services</a><a href="programs.html">Programs</a><a href="case-studies.html">Company</a></div>
   <a class="btn pri" href="hire.html">Book now</a>
 </nav>
@@ -138,13 +138,13 @@ footer h4{color:var(--ink);font:600 15px Sora,sans-serif;margin:0 0 10px}footer 
         <h1>Inspection rounds, on four legs.</h1>
         <p class="lede">Rent our quadruped Inspection Robo with a trained Rentobots operator. It walks your plant route, captures every gauge, valve, panel and fire door on camera, flags what looks wrong, and hands you a report the same day.</p>
         <div class="cta">
-          <a class="btn pri" href="https://wa.me/917012230818?text=Hi%2C%20I%27d%20like%20to%20book%20an%20Inspection%20Robo%20pilot%20day" target="_blank" rel="noopener">Book a pilot day</a>
+          <a class="btn pri" href="#contact" data-contact="Hi, I'd like to book an Inspection Robo pilot day">Book a pilot day</a>
           <a class="btn" href="#builder">Watch a round run ↓</a>
         </div>
       </div>
       <div>
         <div class="stage">
-          <img src="assets/img/d1-white.webp" alt="Inspection Robo, a quadruped robot for plant inspection rounds" width="1536" height="1024" fetchpriority="high" decoding="async">
+          <img src="/assets/img/d1-white.webp" alt="Inspection Robo, a quadruped robot for plant inspection rounds" width="1536" height="1024" fetchpriority="high" decoding="async">
           <div class="chip" style="left:4%;top:8%"><i></i>Header PT-04 · 6.8 bar</div>
           <div class="chip" style="right:4%;top:14%"><i></i>Valve V-13 · Closed</div>
           <div class="chip b" style="left:5%;bottom:14%"><i></i>Fire door B2 · Open</div>
@@ -234,18 +234,18 @@ footer h4{color:var(--ink);font:600 15px Sora,sans-serif;margin:0 0 10px}footer 
   <div class="wrap">
     <h2>Tell us what you need inspected.</h2>
     <p class="lede" style="margin:16px auto 0">Send your site type, location and the checks you run today. We'll come back with a route plan and dates.</p>
-    <div class="cta"><a class="btn pri" href="https://wa.me/917012230818?text=Hi%20Rentobots%2C%20I%20need%20inspection%20rounds%20at%20my%20site" target="_blank" rel="noopener">Message us on WhatsApp</a><a class="btn" href="hire.html">Book now</a></div>
-    <p class="num">WhatsApp +91 70122 30818 · www.rentobots.com</p>
+    <div class="cta"><a class="btn pri" href="#contact" data-contact="Hi Rentobots, I need inspection rounds at my site">Message us</a><a class="btn" href="hire.html">Book now</a></div>
+    <p class="num">Tel +91 70122 30818 · www.rentobots.com</p>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
     <div class="fg">
-      <div><a class="logo" href="index.html" aria-label="Rentobots home"><img src="assets/img/rentobots-logo.webp" alt="Rentobots" width="133" height="24" style="height:24px"></a><p style="margin-top:16px;max-width:34ch">Robots for events, education and industry. Kozhikode · Hyderabad.</p></div>
+      <div><a class="logo" href="index.html" aria-label="Rentobots home"><img src="/assets/img/rentobots-logo.webp" alt="Rentobots" width="133" height="24" style="height:24px"></a><p style="margin-top:16px;max-width:34ch">Robots for events, education and industry. Kozhikode · Hyderabad.</p></div>
       <div><h4>Solutions</h4><a href="inspection.html">Industry</a><a href="applications.html">Events</a><a href="programs.html">Education</a><a href="services.html">Custom development</a></div>
       <div><h4>Robots</h4><a href="d1.html">D1 quadruped</a><a href="robot-models.html#pachu">Pachu humanoid</a><a href="robot-models.html#kuttappan">Robot dogs</a></div>
-      <div><h4>Contact</h4><a href="https://wa.me/917012230818" target="_blank" rel="noopener">+91 70122 30818</a><a href="hire.html">Book a robot</a><a href="partner.html">Partner program</a></div>
+      <div><h4>Contact</h4><a href="#contact" data-contact="">+91 70122 30818</a><a href="hire.html">Book a robot</a><a href="partner.html">Partner program</a></div>
     </div>
     <div class="legal"><span>© 2026 Rentobots. All rights reserved.</span><span>Kozhikode · Hyderabad</span></div>
   </div>
@@ -310,7 +310,7 @@ const B=[
  {t:'PPE check',h:'Sees who is in the zone, and what they wear.',p:'In marked zones the robot records helmets, vests and goggles on camera. Your safety officer decides what happens next.',l:['Helmets and hi-vis vests','Restricted zone entries','Photo record for audits'],s:'Two people in Boiler house. One without helmet.'},
  {t:'Thermal check',h:'Finds the motor running hot.',p:'With the thermal camera payload fitted, the robot captures heat images of motors, panels and joints, so hot spots show up before a breakdown does.',l:['Motors, bearings and pumps','Electrical panels and cable joints','Before and after comparison'],s:'Motor M3 at 71 °C. Last round 54 °C.'},
  {t:'Night patrol',h:'Keeps walking after the shift ends.',p:'For shutdowns, night shifts and holidays, the robot runs patrol routes with the operator monitoring live video from a safe point.',l:['Perimeter and store rooms','Leaks, spills and smoke','Live video to the operator'],s:'Spill near Aisle 7. Photo sent to supervisor.'},
- {t:'Team alerts',h:'Urgent findings go out on the spot.',p:'Anything flagged during the round is passed to the person you name, with a photo and location, while the round carries on.',l:['WhatsApp or call to your contact','Photo and location with every alert','Agreed escalation list'],s:'Alert: Valve V-13 open, expected closed.'},
+ {t:'Team alerts',h:'Urgent findings go out on the spot.',p:'Anything flagged during the round is passed to the person you name, with a photo and location, while the round carries on.',l:['WeChat or call to your contact','Photo and location with every alert','Agreed escalation list'],s:'Alert: Valve V-13 open, expected closed.'},
  {t:'Report',h:'Every round ends in one report.',p:'You get a clear report after each round: every checkpoint, its status, photos, and what was flagged. Easy to file for audits.',l:['PDF report with photos','Spreadsheet of all readings','Video record on request'],s:'15 checks · 12 OK · 3 flagged.'}
 ];
 const tabs=$('tabs'),blk=$('blk');let cur=0;
@@ -334,7 +334,7 @@ const P=[
  {h:'Weekly',p:'For shutdowns, audits and short projects.',l:['Daily rounds on agreed routes','Night patrol option','Daily reports'],c:' hot'},
  {h:'Monthly',p:'Regular rounds without adding headcount.',l:['Fixed schedule of rounds','Routes updated as your site changes','Monthly summary'],c:''}
 ];
-$('plans').innerHTML=P.map(p=>`<div class="card plan${p.c}"><h3>${p.h}</h3><p>${p.p}</p><ul>${p.l.map(x=>`<li>${x}</li>`).join('')}</ul><a class="pr" style="text-decoration:none;color:var(--cy)" href="https://wa.me/917012230818?text=Hi%2C%20please%20share%20an%20Inspection%20Robo%20${p.h}%20quote" target="_blank" rel="noopener">Get a quote →</a></div>`).join('');
+$('plans').innerHTML=P.map(p=>`<div class="card plan${p.c}"><h3>${p.h}</h3><p>${p.p}</p><ul>${p.l.map(x=>`<li>${x}</li>`).join('')}</ul><a class="pr" style="text-decoration:none;color:var(--cy)" href="#contact" data-contact="Hi, please share an Inspection Robo ${p.h} quote">Get a quote →</a></div>`).join('');
 
 const Q=[
  ['Does the robot run on its own?','It walks the agreed route and a trained Rentobots operator stays on site for every booking, supervising the robot and confirming each capture. You never have to operate it yourself.'],

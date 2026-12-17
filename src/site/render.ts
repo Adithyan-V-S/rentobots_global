@@ -16,7 +16,6 @@ import { PRODUCT_CATEGORY_INFO } from '../collections/Products'
  */
 
 const SITE_DIR = path.join(process.cwd(), 'site')
-const WHATSAPP = '917012230818'
 
 export const PAGES = fs
   .readdir(SITE_DIR)
@@ -186,7 +185,7 @@ function productHtml(p: Product, i: number) {
 <h3 style="margin: 0; font-family: 'Inter', sans-serif; font-weight: 600; font-size: 22px; line-height: 1.2">${esc(p.name)}</h3>
 <p style="margin: 0; flex-grow: 1; font-size: 15px; line-height: 1.6; color: #9C9C9D">${esc(p.description)}</p>
 ${specs.length ? `<ul aria-label="Key specs" style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px">${specs.map((s) => `<li style="font-size: 13px; padding: 6px 10px; border: 1px solid #2F3031; border-radius: 6px; color: #E6E6E6">${esc(s)}</li>`).join('')}</ul>` : ''}
-<a class="rb-ghost" href="https://wa.me/${WHATSAPP}?text=${esc(encodeURIComponent(msg))}" target="_blank" rel="noopener" style="margin-top: 6px; color: #FFFFFF; padding: 12px 18px; border: 1px solid #363739; font-size: 14px; font-weight: 600; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 8px">Enquire on WhatsApp <span aria-hidden="true">→</span></a>
+<a class="rb-ghost" href="#contact" data-contact="${esc(msg)}" style="margin-top: 6px; color: #FFFFFF; padding: 12px 18px; border: 1px solid #363739; font-size: 14px; font-weight: 600; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 8px">Enquire now <span aria-hidden="true">→</span></a>
 </div>
 </article>`
 }

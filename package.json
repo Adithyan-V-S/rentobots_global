@@ -13,6 +13,7 @@
     "generate:importmap": "cross-env NODE_OPTIONS=--no-deprecation payload generate:importmap",
     "generate:types": "cross-env NODE_OPTIONS=--no-deprecation payload generate:types",
     "payload": "cross-env NODE_OPTIONS=--no-deprecation payload",
+    "i18n": "node scripts/i18n-texts.mjs",
     "ci": "cross-env NODE_OPTIONS=--no-deprecation payload migrate && npm run build"
   },
   "dependencies": {
@@ -23,7 +24,9 @@
     "@payloadcms/ui": "3.94.1",
     "cross-env": "^7.0.3",
     "dotenv": "16.4.7",
+    "entities": "^7.0.1",
     "graphql": "^16.8.1",
+    "htmlparser2": "^10.1.0",
     "next": "16.4.6",
     "payload": "3.94.1",
     "react": "19.2.9",

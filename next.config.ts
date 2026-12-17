@@ -28,7 +28,7 @@ const nextConfig: NextConfig = {
   },
   // The page templates in /site are read at runtime; make sure they ship with the server.
   outputFileTracingIncludes: {
-    '/[[...slug]]': ['./site/**/*'],
+    '/[[...slug]]': ['./site/**/*', './i18n/*.json'],
   },
   poweredByHeader: false,
   async redirects() {

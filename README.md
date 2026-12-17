@@ -67,3 +67,17 @@ npm run seed
 
 Locally, tables update automatically. For the online database, after changing a collection run
 `npm run payload migrate:create <name>` and commit the new file in `src/migrations/`.
+
+## Global site (rentobots.cn): languages
+
+- English pages have no prefix (`/products`); other languages use their code (`/zh/products`).
+- Translations live in `i18n/<code>.json` as `{ "English text": "translation" }`. A language
+  appears in the menu as soon as its file exists. Every translated piece shows the English
+  underneath as a small subtitle (house rule). Untranslated text simply stays English.
+- `<0>…</0>` and `<1/>` in a text stand for links/bold/icons of the original; keep them in the translation.
+- With `npm run dev` running: `npm run i18n` writes `i18n/_texts.json` (all texts) and
+  `i18n/_missing-<code>.json` (what each language still needs).
+- Engine: `src/site/i18n.ts` (server) + `public/assets/js/global.js` and `rb.js` (text added by page scripts).
+- No WhatsApp on this site: buttons open the contact box (WeChat / email / phone),
+  details in `src/site/contact.ts` (or env `CONTACT_WECHAT`, `CONTACT_EMAIL`, `CONTACT_PHONE`, `CONTACT_WECHAT_QR`).
+- Fonts are self-hosted (`public/assets/fonts`); no Google requests, so pages load in mainland China.

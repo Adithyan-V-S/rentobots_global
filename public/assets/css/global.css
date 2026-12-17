@@ -1,0 +1,59 @@
+/* Rentobots global site: translations with English subtitles, language menu, contact box. */
+
+/* Chinese, Japanese and Korean use the visitor's own system fonts (no web-font download). */
+html:lang(zh-CN) body{font-family:'Inter','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','Source Han Sans SC',system-ui,sans-serif}
+html:lang(ja) body{font-family:'Inter','Hiragino Sans','Yu Gothic UI','Meiryo','Noto Sans JP',system-ui,sans-serif}
+html:lang(ko) body{font-family:'Inter','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',system-ui,sans-serif}
+
+/* A translated piece: translation on top, the English underneath in small, dimmer type. */
+.i18n{display:inline-block;max-width:100%}
+.i18n-t{display:block}
+.i18n-en{display:block;margin-top:.28em;font-size:max(11px,.62em);line-height:1.35;font-weight:400;letter-spacing:.01em;opacity:.6;text-transform:none;font-family:'Inter',system-ui,sans-serif}
+.i18n-en a{pointer-events:none}
+.i18n-en .i18n-en{display:none}
+/* Very large headings: keep the subtitle readable but modest. */
+h1 .i18n-en{font-size:max(13px,.3em);letter-spacing:0;margin-top:.6em}
+h2 .i18n-en{font-size:max(12px,.42em);letter-spacing:0;margin-top:.45em}
+/* Buttons and small labels: subtitle stays inside the button. */
+.rb-btn .i18n,.rb-ghost .i18n,button .i18n{text-align:center}
+.rb-dd-btn .i18n{text-align:left}
+
+/* Language menu (desktop) */
+.rb-lang .rb-dd-btn{gap:6px;color:#E6E6E6}
+.rb-lang .rb-dd-menu{left:auto;right:-12px;min-width:170px}
+.rb-nav .rb-lang .rb-dd-menu a[aria-current]{color:rgb(63,193,255) !important}
+html[dir="rtl"] .rb-lang .rb-dd-menu{right:auto;left:-12px}
+
+/* Language list (mobile menu) */
+.rb-lang-m{margin-top:10px;padding:12px 14px 6px;border-top:1px solid #1b1c1e}
+.rb-lang-m-h{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#8B8C8D;margin-bottom:10px}
+.rb-lang-m-list{display:flex;flex-wrap:wrap;gap:8px}
+.rb-lang-m-list a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid #2F3031;font-size:14px;color:#E6E6E6;text-decoration:none}
+.rb-lang-m-list a[aria-current]{border-color:rgb(63,193,255);color:rgb(63,193,255)}
+
+/* Contact box (replaces WhatsApp) */
+.rb-contact{width:min(680px,calc(100vw - 32px));max-height:calc(100vh - 48px);box-sizing:border-box;padding:32px;border:1px solid #1b1c1e;border-radius:24px;background:#07080a;color:#FFFFFF;font-family:inherit;box-shadow:rgba(0,0,0,.6) 0 20px 80px}
+.rb-contact::backdrop{background:rgba(4,5,6,.72);backdrop-filter:blur(4px)}
+.rb-contact h2{margin:0 0 8px;font-size:28px;font-weight:600;line-height:1.15}
+.rb-contact-sub{margin:0 0 22px;font-size:15px;line-height:1.6;color:#9C9C9D}
+.rb-contact-x{position:absolute;top:14px;right:14px;margin:0}
+html[dir="rtl"] .rb-contact-x{right:auto;left:14px}
+.rb-contact-x button{width:44px;height:44px;border-radius:999px;border:1px solid #2F3031;background:transparent;color:#E6E6E6;font-size:24px;line-height:1;cursor:pointer}
+.rb-contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px}
+.rb-contact-card{display:flex;flex-direction:column;gap:10px;align-items:flex-start;padding:18px;border:1px solid #1b1c1e;border-radius:16px;background:#040506}
+.rb-contact-card img{width:148px;height:148px;border-radius:10px;background:#FFFFFF}
+.rb-contact-lbl{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#8B8C8D}
+.rb-contact-val{font-size:17px;font-weight:600;word-break:break-all}
+.rb-contact-copy,.rb-contact-go{appearance:none;display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid #363739;background:transparent;color:#FFFFFF;font:inherit;font-size:14px;font-weight:600;text-decoration:none;cursor:pointer}
+.rb-contact-copy:hover,.rb-contact-go:hover{background:#111214}
+.rb-contact-msg{margin:0 0 18px;padding:16px;border:1px dashed #363739;border-radius:16px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.rb-contact-msg pre{margin:0;max-height:160px;overflow:auto;white-space:pre-wrap;font:inherit;font-size:14px;line-height:1.55;color:#E6E6E6;width:100%}
+@media (max-width:520px){.rb-contact{padding:24px 18px}.rb-contact h2{font-size:24px;padding-right:44px}}
+
+/* Uppercase labels use Geist Mono; give Chinese/Japanese/Korean a clean sans fallback (not a serif)
+   and normal spacing, since wide letter-spacing looks broken in CJK. */
+html:lang(zh-CN) [style*="text-transform: uppercase"]{font-family:'Geist Mono','PingFang SC','Microsoft YaHei','Noto Sans SC',ui-monospace,monospace !important}
+html:lang(ja) [style*="text-transform: uppercase"]{font-family:'Geist Mono','Hiragino Sans','Yu Gothic UI','Noto Sans JP',ui-monospace,monospace !important}
+html:lang(ko) [style*="text-transform: uppercase"]{font-family:'Geist Mono','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',ui-monospace,monospace !important}
+html:lang(zh-CN) .i18n-t,html:lang(ja) .i18n-t,html:lang(ko) .i18n-t{letter-spacing:.02em}
+.rb-contact-msg[hidden]{display:none}
