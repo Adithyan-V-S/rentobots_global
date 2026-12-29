@@ -339,7 +339,8 @@ export function localize(html: string, page: string, code: string) {
 
   const menus = languageMenus(page, lang, tr('Language') || 'Language')
   html = html.replace(/(<nav class="rb-nav"[\s\S]*?)(<a class="rb-btn")/g, `$1${menus.desktop}\n$2`)
-  html = html.replace(/(<nav aria-label="Mobile menu"[\s\S]*?)(<a class="rb-btn")/g, `$1${menus.mobile}\n$2`)
+  // Find the phone menu by its <details class="rb-mnav"> wrapper: its aria-label is already translated here.
+  html = html.replace(/(<details class="rb-mnav"[\s\S]*?)(<a class="rb-btn")/g, `$1${menus.mobile}\n$2`)
 
   html = html.replace('</head>', '<link rel="stylesheet" href="/assets/css/global.css?v=3">\n</head>')
   return html
