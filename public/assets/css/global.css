@@ -1,5 +1,7 @@
 /* Rentobots global site: languages, language menu, contact box. */
 
+/* Pop-ups added to <body> (contact box, cart) use the site font, not the browser default serif. */
+body{font-family:'Inter',system-ui,sans-serif}
 /* Chinese, Japanese and Korean use the visitor's own system fonts (no web-font download). */
 html:lang(zh-CN) body{font-family:'Inter','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','Source Han Sans SC',system-ui,sans-serif}
 html:lang(ja) body{font-family:'Inter','Hiragino Sans','Yu Gothic UI','Meiryo','Noto Sans JP',system-ui,sans-serif}
@@ -47,3 +49,65 @@ html:lang(ja) [style*="text-transform: uppercase"]{font-family:'Geist Mono','Hir
 html:lang(ko) [style*="text-transform: uppercase"]{font-family:'Geist Mono','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',ui-monospace,monospace !important}
 html[dir="rtl"] [style*="text-transform: uppercase"]{font-family:'Geist Mono','Segoe UI',Tahoma,'Noto Sans Arabic','Geeza Pro',sans-serif !important}
 .rb-contact-msg[hidden]{display:none}
+
+/* WhatsApp option in the contact box */
+.rb-contact-wa{background:#25D366;border-color:#25D366;color:#04130a;font-weight:600}
+.rb-contact-wa:hover{background:#3ee07a}
+
+/* ---------- Shop: cart button, cart page, checkout, order page ---------- */
+html:not(.rb-tour-on) [data-add-to-cart][data-type="tour"]{display:none !important}
+.rb-cart-fab{position:fixed;left:20px;bottom:20px;z-index:40;display:inline-flex;align-items:center;gap:8px;height:52px;padding:0 18px;border-radius:999px;background:#E6E6E6;color:#040506;text-decoration:none;font-weight:600;box-shadow:rgba(0,0,0,.5) 0 8px 24px}
+.rb-cart-fab[hidden]{display:none}
+.rb-cart-fab:hover{background:#FFFFFF}
+html[dir="rtl"] .rb-cart-fab{left:auto;right:20px}
+.rb-cart-n{min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:#040506;color:#FFFFFF;font-size:12px;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box}
+.rb-toast{position:fixed;left:50%;bottom:24px;z-index:60;transform:translate(-50%,20px);opacity:0;transition:opacity .25s,transform .25s;padding:14px 20px;border-radius:14px;border:1px solid #2F3031;background:#111214;color:#E6E6E6;font-size:15px;box-shadow:rgba(0,0,0,.6) 0 12px 40px;max-width:calc(100vw - 40px)}
+.rb-toast.on{opacity:1;transform:translate(-50%,0)}
+.rb-toast a{color:rgb(63,193,255);margin-left:8px;text-decoration:none;font-weight:600}
+
+.rb-shop{margin-top:40px;color:#E6E6E6}
+.rb-shop-loading,.rb-shop-empty p{color:#9C9C9D;font-size:17px}
+.rb-shop-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.rb-shop-actions a,.rb-pay .rb-ghost,.rb-shop>.rb-ghost{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;border:1px solid #363739;color:#FFFFFF;text-decoration:none;font-weight:600}
+.rb-cart-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:start}
+@media (max-width:860px){.rb-cart-grid{grid-template-columns:1fr}}
+.rb-cur{display:inline-flex;border:1px solid #2F3031;border-radius:999px;padding:4px;margin-bottom:16px}
+.rb-cur button{appearance:none;border:0;background:transparent;color:#9C9C9D;font:inherit;font-size:14px;font-weight:600;min-height:36px;min-width:64px;border-radius:999px;cursor:pointer}
+.rb-cur button[aria-pressed="true"]{background:#E6E6E6;color:#040506}
+.rb-cart-lines{list-style:none;margin:0;padding:0;border-top:1px solid #1b1c1e}
+.rb-cart-line{display:grid;grid-template-columns:72px minmax(0,1fr) auto auto 36px;align-items:center;gap:16px;padding:16px 0;border-bottom:1px solid #1b1c1e}
+.rb-order-line{grid-template-columns:minmax(0,1fr) auto}
+.rb-cart-line img,.rb-cart-ph{width:72px;height:72px;border-radius:12px;object-fit:cover;background:#111214;display:block}
+.rb-cart-main{display:flex;flex-direction:column;gap:4px;min-width:0}
+.rb-cart-main a,.rb-order-name{color:#FFFFFF;text-decoration:none;font-weight:600;font-size:16px}
+.rb-cart-main span{color:#8B8C8D;font-size:14px}
+.rb-cart-qty{display:inline-flex;align-items:center;border:1px solid #2F3031;border-radius:999px}
+.rb-cart-qty button{appearance:none;border:0;background:transparent;color:#E6E6E6;width:36px;height:36px;font-size:18px;cursor:pointer;border-radius:999px}
+.rb-cart-qty button:disabled{opacity:.35;cursor:default}
+.rb-cart-qty span{min-width:24px;text-align:center;font-weight:600}
+.rb-cart-sum{font-size:16px;color:#FFFFFF;white-space:nowrap}
+.rb-cart-rm{appearance:none;border:0;background:transparent;color:#8B8C8D;font-size:22px;width:36px;height:36px;cursor:pointer;border-radius:999px}
+.rb-cart-rm:hover{color:#FFFFFF;background:#111214}
+@media (max-width:560px){.rb-cart-line{grid-template-columns:56px minmax(0,1fr) auto;row-gap:10px}.rb-cart-line img,.rb-cart-ph{width:56px;height:56px;grid-row:1/3}.rb-cart-main{grid-column:2;grid-row:1}.rb-cart-rm{grid-column:3;grid-row:1;justify-self:end}.rb-cart-qty{grid-column:2;grid-row:2;justify-self:start}.rb-cart-sum{grid-column:3;grid-row:2;justify-self:end}.rb-order-line{grid-template-columns:minmax(0,1fr) auto}.rb-order-line .rb-cart-main,.rb-order-line .rb-cart-sum{grid-column:auto;grid-row:auto}}
+.rb-cart-total{display:flex;justify-content:space-between;align-items:baseline;padding:20px 0;font-size:18px}
+.rb-cart-total strong{font-size:28px;color:#FFFFFF}
+.rb-shop-note{color:#8B8C8D;font-size:14px;line-height:1.6;margin:8px 0 0}
+.rb-checkout{display:flex;flex-direction:column;gap:14px;padding:28px;border:1px solid #1b1c1e;border-radius:20px;background:#07080a}
+.rb-checkout h2,.rb-pay h2{margin:0 0 4px;font-size:22px;font-weight:600;color:#FFFFFF}
+.rb-f{display:flex;flex-direction:column;gap:6px;font-size:14px;color:#9C9C9D}
+.rb-f input,.rb-f textarea{font:inherit;font-size:16px;color:#FFFFFF;background:#040506;border:1px solid #2F3031;border-radius:12px;padding:12px 14px;min-height:48px;box-sizing:border-box;width:100%}
+.rb-f input:focus,.rb-f textarea:focus{outline:2px solid rgb(63,193,255);outline-offset:1px;border-color:transparent}
+.rb-check{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#9C9C9D;line-height:1.5}
+.rb-check input{width:20px;height:20px;margin-top:1px;accent-color:#E6E6E6}
+.rb-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.rb-checkout .rb-btn{border:0;min-height:52px;font:inherit;font-size:16px;font-weight:600;cursor:pointer;border-radius:999px !important}
+.rb-checkout .rb-btn:disabled{opacity:.5;cursor:default}
+.rb-shop-err{margin:0;padding:12px 14px;border-radius:12px;background:#2a1012;color:#ffb4b4;font-size:14px}
+.rb-order-thanks{padding:16px 20px;border-radius:14px;background:#0d2316;color:#9be7b4;font-size:16px;margin:0 0 24px}
+.rb-order-meta{display:flex;flex-wrap:wrap;gap:12px 40px;margin-bottom:24px}
+.rb-order-meta div{display:flex;flex-direction:column;gap:4px}
+.rb-order-meta span{font-size:13px;color:#8B8C8D}
+.rb-order-meta strong{font-size:18px;color:#FFFFFF}
+.rb-st-pending{color:#f5c26b !important}.rb-st-paid,.rb-st-fulfilled{color:#6fdc98 !important}.rb-st-cancelled,.rb-st-refunded{color:#9C9C9D !important}
+.rb-pay{margin:16px 0;padding:24px;border:1px solid #1b1c1e;border-radius:20px;background:#07080a;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.rb-pay p{margin:0;color:#9C9C9D;line-height:1.6}

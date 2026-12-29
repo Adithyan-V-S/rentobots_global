@@ -74,6 +74,7 @@ export interface Config {
     faqs: Faq;
     media: Media;
     bookings: Booking;
+    orders: Order;
     users: User;
     'payload-kv': PayloadKv;
     'payload-locked-documents': PayloadLockedDocument;
@@ -89,6 +90,7 @@ export interface Config {
     faqs: FaqsSelect<false> | FaqsSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
     bookings: BookingsSelect<false> | BookingsSelect<true>;
+    orders: OrdersSelect<false> | OrdersSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
@@ -101,9 +103,11 @@ export interface Config {
   fallbackLocale: null;
   globals: {
     'operator-workshop': OperatorWorkshop;
+    'shop-settings': ShopSetting;
   };
   globalsSelect: {
     'operator-workshop': OperatorWorkshopSelect<false> | OperatorWorkshopSelect<true>;
+    'shop-settings': ShopSettingsSelect<false> | ShopSettingsSelect<true>;
   };
   locale: null;
   widgets: {
@@ -293,6 +297,14 @@ export interface Product {
       }[]
     | null;
   /**
+   * Leave empty to show only "Enquire now". With a price, visitors can buy it online.
+   */
+  priceEUR?: number | null;
+  /**
+   * Price for visitors paying in US dollars.
+   */
+  priceUSD?: number | null;
+  /**
    * Untick to hide it from the website without deleting it.
    */
   published?: boolean | null;
@@ -391,6 +403,64 @@ export interface Booking {
   createdAt: string;
 }
 /**
+ * For a rental or a quoted job: create an order here with the customer and the items, save it, then send the customer the "Customer link".
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "orders".
+ */
+export interface Order {
+  id: number;
+  /**
+   * Made automatically.
+   */
+  number?: string | null;
+  status: 'pending' | 'paid' | 'fulfilled' | 'cancelled' | 'refunded';
+  /**
+   * Send this link to the customer (after saving).
+   */
+  customerLink?: string | null;
+  paidAt?: string | null;
+  internalNotes?: string | null;
+  token?: string | null;
+  source?: ('website' | 'admin') | null;
+  currency: 'EUR' | 'USD';
+  /**
+   * Worked out from the items.
+   */
+  total?: number | null;
+  items?:
+    | {
+        kind?: ('product' | 'tour' | 'rental' | 'service' | 'other') | null;
+        /**
+         * e.g. "Pachu humanoid · 1 day hire, Berlin"
+         */
+        name: string;
+        qty: number;
+        unitPrice: number;
+        /**
+         * Filled in by the website cart.
+         */
+        ref?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  name?: string | null;
+  email?: string | null;
+  phone?: string | null;
+  company?: string | null;
+  vatId?: string | null;
+  country?: string | null;
+  address?: string | null;
+  notes?: string | null;
+  /**
+   * e.g. PayPal, bank transfer.
+   */
+  paymentProvider?: string | null;
+  paymentRef?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "users".
  */
@@ -468,6 +538,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'bookings';
         value: number | Booking;
+      } | null)
+    | ({
+        relationTo: 'orders';
+        value: number | Order;
       } | null)
     | ({
         relationTo: 'users';
@@ -554,6 +628,8 @@ export interface ProductsSelect<T extends boolean = true> {
         text?: T;
         id?: T;
       };
+  priceEUR?: T;
+  priceUSD?: T;
   published?: T;
   sortOrder?: T;
   updatedAt?: T;
@@ -674,6 +750,43 @@ export interface BookingsSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "orders_select".
+ */
+export interface OrdersSelect<T extends boolean = true> {
+  number?: T;
+  status?: T;
+  customerLink?: T;
+  paidAt?: T;
+  internalNotes?: T;
+  token?: T;
+  source?: T;
+  currency?: T;
+  total?: T;
+  items?:
+    | T
+    | {
+        kind?: T;
+        name?: T;
+        qty?: T;
+        unitPrice?: T;
+        ref?: T;
+        id?: T;
+      };
+  name?: T;
+  email?: T;
+  phone?: T;
+  company?: T;
+  vatId?: T;
+  country?: T;
+  address?: T;
+  notes?: T;
+  paymentProvider?: T;
+  paymentRef?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "users_select".
  */
 export interface UsersSelect<T extends boolean = true> {
@@ -753,12 +866,41 @@ export interface OperatorWorkshop {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "shop-settings".
+ */
+export interface ShopSetting {
+  id: number;
+  tourName?: string | null;
+  /**
+   * Leave empty to hide "Reserve a seat".
+   */
+  tourSeatEUR?: number | null;
+  tourSeatUSD?: number | null;
+  tourSeatsMax?: number | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "operator-workshop_select".
  */
 export interface OperatorWorkshopSelect<T extends boolean = true> {
   format?: T;
   seats?: T;
   nextBatch?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "shop-settings_select".
+ */
+export interface ShopSettingsSelect<T extends boolean = true> {
+  tourName?: T;
+  tourSeatEUR?: T;
+  tourSeatUSD?: T;
+  tourSeatsMax?: T;
   updatedAt?: T;
   createdAt?: T;
   globalType?: T;

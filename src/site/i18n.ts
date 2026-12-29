@@ -42,9 +42,18 @@ export function loadDict(code: string): Dict | null {
   if (!DEV && dictCache.has(code)) return dictCache.get(code)!
   const file = path.join(I18N_DIR, `${code}.json`)
   if (!fs.existsSync(file)) return null
-  const dict = JSON.parse(fs.readFileSync(file, 'utf8')) as Dict
+  const dict = { ...(JSON.parse(fs.readFileSync(file, 'utf8')) as Dict), ...shopDict(code) }
   dictCache.set(code, dict)
   return dict
+}
+
+/** Shop / cart / order-page texts for one language (i18n/shop.json), also sent to cart.js. */
+function shopDict(code: string): Dict {
+  const file = path.join(I18N_DIR, 'shop.json')
+  if (!fs.existsSync(file)) return {}
+  const all = JSON.parse(fs.readFileSync(file, 'utf8')) as Record<string, Dict | string>
+  const d = all[code]
+  return d && typeof d === 'object' ? d : {}
 }
 
 /** Languages that can be shown: English plus every language that has a dictionary file. */
@@ -248,12 +257,14 @@ function languageMenus(page: string, lang: Locale, heading: string) {
 function contactBox() {
   const c = CONTACT
   const tel = c.phone.replace(/[^+\d]/g, '')
+  const wa = c.whatsapp.replace(/\D/g, '')
   return `<dialog id="rb-contact" class="rb-contact" aria-labelledby="rb-contact-h">
 <form method="dialog" class="rb-contact-x"><button aria-label="Close">×</button></form>
 <h2 id="rb-contact-h">Contact Rentobots</h2>
 <p class="rb-contact-sub">Choose how you would like to reach us. We reply within one working day.</p>
 <div class="rb-contact-msg" hidden><div class="rb-contact-lbl">Your message</div><pre></pre><button type="button" class="rb-contact-copy" data-copy="msg">Copy message</button></div>
 <div class="rb-contact-grid">
+<div class="rb-contact-card"><div class="rb-contact-lbl">WhatsApp</div><div class="rb-contact-val notranslate" translate="no">${escText(c.whatsapp)}</div><a class="rb-contact-go rb-contact-wa" data-wa="${wa}" href="https://wa.me/${wa}" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
 <div class="rb-contact-card"><div class="rb-contact-lbl">WeChat</div><div class="rb-contact-val notranslate" translate="no">${escText(c.wechat)}</div>${c.wechatQr ? `<img src="${escAttr(c.wechatQr)}" alt="WeChat QR code" width="148" height="148">` : ''}<button type="button" class="rb-contact-copy" data-copy="wechat" data-value="${escAttr(c.wechat)}">Copy WeChat ID</button></div>
 <div class="rb-contact-card"><div class="rb-contact-lbl">Email</div><div class="rb-contact-val notranslate" translate="no">${escText(c.email)}</div><a class="rb-contact-go" data-mail="${escAttr(c.email)}" href="mailto:${escAttr(c.email)}">Write an email</a></div>
 <div class="rb-contact-card"><div class="rb-contact-lbl">Phone</div><div class="rb-contact-val notranslate" translate="no">${escText(c.phone)}</div><a class="rb-contact-go" href="tel:${tel}">Call us</a></div>
@@ -273,8 +284,11 @@ export function localize(html: string, page: string, code: string) {
   // so /zh/hire still finds /assets/...
   html = html.replace(/(["'(])assets\//g, '$1/assets/')
 
-  // The contact box (WeChat / email / phone) replaces WhatsApp; it is translated with the page.
-  html = html.replace(/<\/body>(?![\s\S]*<\/body>)/, `${contactBox()}\n<script src="/assets/js/global.js?v=2" defer></script>\n</body>`)
+  // The contact box (WhatsApp / WeChat / email / phone) and the cart; translated with the page.
+  html = html.replace(
+    /<\/body>(?![\s\S]*<\/body>)/,
+    `${contactBox()}\n<script src="/assets/js/global.js?v=3" defer></script>\n<script src="/assets/js/cart.js?v=1" defer></script>\n</body>`,
+  )
 
   // 1. Translate the body text (translation only, no English subtitle).
   if (lang.code !== 'en') {
@@ -303,7 +317,7 @@ export function localize(html: string, page: string, code: string) {
     })
     // Labels made by the page's scripts (booking form, case-study pop-ups ...): used by rb.js
     // and global.js to translate text that appears after the page has loaded.
-    const js: Dict = {}
+    const js: Dict = { ...shopDict(lang.code) } // cart.js is a separate file, so its texts are always sent
     for (const s of scriptStrings(html)) {
       const t = tr(s)
       if (t) js[s] = t
@@ -342,6 +356,6 @@ export function localize(html: string, page: string, code: string) {
   // Find the phone menu by its <details class="rb-mnav"> wrapper: its aria-label is already translated here.
   html = html.replace(/(<details class="rb-mnav"[\s\S]*?)(<a class="rb-btn")/g, `$1${menus.mobile}\n$2`)
 
-  html = html.replace('</head>', '<link rel="stylesheet" href="/assets/css/global.css?v=3">\n</head>')
+  html = html.replace('</head>', '<link rel="stylesheet" href="/assets/css/global.css?v=4">\n</head>')
   return html
 }

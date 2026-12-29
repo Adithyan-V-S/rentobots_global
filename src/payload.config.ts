@@ -15,6 +15,8 @@ import { Bookings } from './collections/Bookings'
 import { Faqs } from './collections/Faqs'
 import { Programs } from './collections/Programs'
 import { OperatorWorkshop } from './globals/OperatorWorkshop'
+import { Orders } from './collections/Orders'
+import { ShopSettings } from './globals/ShopSettings'
 
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
@@ -57,8 +59,8 @@ export default buildConfig({
       baseDir: path.resolve(dirname),
     },
   },
-  collections: [CaseStudies, Products, Robots, Programs, Faqs, Media, Bookings, Users],
-  globals: [OperatorWorkshop],
+  collections: [CaseStudies, Products, Robots, Programs, Faqs, Media, Bookings, Orders, Users],
+  globals: [OperatorWorkshop, ShopSettings],
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',
   typescript: {

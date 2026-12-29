@@ -37,7 +37,7 @@ export const Products: CollectionConfig = {
     delete: adminsOnly,
   },
   defaultSort: 'sortOrder',
-  hooks: revalidatePages(['products']),
+  hooks: revalidatePages(['products', 'cart']),
   fields: [
     { name: 'name', type: 'text', required: true, admin: { description: 'e.g. Unitree G1 EDU U8' } },
     {
@@ -57,6 +57,19 @@ export const Products: CollectionConfig = {
       type: 'array',
       maxRows: 6,
       fields: [{ name: 'text', type: 'text', required: true }],
+    },
+    {
+      type: 'row',
+      fields: [
+        {
+          name: 'priceEUR',
+          label: 'Price (EUR)',
+          type: 'number',
+          min: 0,
+          admin: { description: 'Leave empty to show only "Enquire now". With a price, visitors can buy it online.' },
+        },
+        { name: 'priceUSD', label: 'Price (USD)', type: 'number', min: 0, admin: { description: 'Price for visitors paying in US dollars.' } },
+      ],
     },
     publishedField,
     {

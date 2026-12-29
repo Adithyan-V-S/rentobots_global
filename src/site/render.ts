@@ -177,6 +177,9 @@ function productHtml(p: Product, i: number) {
   const w = m?.sizes?.card?.width || m?.width || 960
   const h = m?.sizes?.card?.height || m?.height || 720
   // Text the live search looks through (lower-cased by the page script).
+  // With a price set in the admin the card shows it and an "Add to cart" button (cart.js shows EUR or USD).
+  const priced = Boolean(p.priceEUR || p.priceUSD)
+  const priceText = p.priceEUR ? `€${Number(p.priceEUR).toLocaleString('en-US')}` : p.priceUSD ? `$${Number(p.priceUSD).toLocaleString('en-US')}` : ''
   const search = [p.name, PRODUCT_CAT[p.category], PRODUCT_CATEGORY_INFO.find((c) => c.value === p.category)?.plural, p.description, ...specs].join(' ')
   return `<article class="rb-card rb-prod" data-cat="${esc(p.category)}" data-search="${esc(search)}" id="${esc(p.slug)}" style="border: 1px solid #1b1c1e; border-radius: 18px; background: #07080a; overflow: hidden; display: flex; flex-direction: column">
 <img ${i < 3 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" src="${esc(imgUrl(m))}" alt="${esc(m?.alt || p.name)}" width="${w}" height="${h}" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: ${imgPos(m)}; background: #111214">
@@ -185,7 +188,9 @@ function productHtml(p: Product, i: number) {
 <h3 style="margin: 0; font-family: 'Inter', sans-serif; font-weight: 600; font-size: 22px; line-height: 1.2">${esc(p.name)}</h3>
 <p style="margin: 0; flex-grow: 1; font-size: 15px; line-height: 1.6; color: #9C9C9D">${esc(p.description)}</p>
 ${specs.length ? `<ul aria-label="Key specs" style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px">${specs.map((s) => `<li style="font-size: 13px; padding: 6px 10px; border: 1px solid #2F3031; border-radius: 6px; color: #E6E6E6">${esc(s)}</li>`).join('')}</ul>` : ''}
-<a class="rb-ghost" href="#contact" data-contact="${esc(msg)}" style="margin-top: 6px; color: #FFFFFF; padding: 12px 18px; border: 1px solid #363739; font-size: 14px; font-weight: 600; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 8px">Enquire now <span aria-hidden="true">→</span></a>
+${priced ? `<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-top: 6px"><span style="font-size: 13px; color: #8B8C8D">Price</span><strong data-price-eur="${p.priceEUR || ''}" data-price-usd="${p.priceUSD || ''}" style="font-size: 22px; font-weight: 600; color: #FFFFFF">${esc(priceText)}</strong></div>
+<button type="button" class="rb-btn" data-add-to-cart data-type="product" data-id="${esc(p.slug)}" style="padding: 12px 18px; border: 0; border-radius: 999px; font: inherit; font-size: 14px; font-weight: 600; min-height: 44px; cursor: pointer">Add to cart</button>` : ''}
+<a class="rb-ghost" href="#contact" data-contact="${esc(msg)}" style="margin-top: ${priced ? '0' : '6px'}; color: #FFFFFF; padding: 12px 18px; border: 1px solid #363739; font-size: 14px; font-weight: 600; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 8px">Enquire now <span aria-hidden="true">→</span></a>
 </div>
 </article>`
 }

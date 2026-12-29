@@ -1,4 +1,4 @@
-/* Rentobots global site: contact box (WeChat / email / phone instead of WhatsApp)
+/* Rentobots global site: contact box (WhatsApp / WeChat / email / phone)
    and remembering the chosen language. No dependencies. */
 (function () {
   'use strict';
@@ -34,6 +34,8 @@
       mail.href = 'mailto:' + addr + '?subject=' + encodeURIComponent('Rentobots enquiry') +
         (msg ? '&body=' + encodeURIComponent(msg) : '');
     }
+    var wa = box.querySelector('[data-wa]');
+    if (wa) wa.href = 'https://wa.me/' + wa.getAttribute('data-wa') + (msg ? '?text=' + encodeURIComponent(msg) : '');
     if (typeof box.showModal === 'function') box.showModal(); else box.setAttribute('open', '');
   }
 
