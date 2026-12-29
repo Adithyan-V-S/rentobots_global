@@ -34,18 +34,13 @@
   }
 
   // Global site: text filled in by the page script (labels, notes) in the visitor's language,
-  // with the English underneath, like the rest of the page (see src/site/i18n.ts).
+  // like the rest of the page (see src/site/i18n.ts).
   function translated(s) {
     var d = window.RB_I18N && window.RB_I18N.t;
     if (!d) return null;
     var k = s.replace(/\s+/g, ' ').trim(), t = d[k];
     if (!t || t === k) return null;
-    var w = document.createElement('span'), a = document.createElement('span'), b = document.createElement('span');
-    w.className = 'i18n'; a.className = 'i18n-t'; b.className = 'i18n-en';
-    b.setAttribute('lang', 'en'); b.setAttribute('aria-hidden', 'true');
-    a.textContent = t; b.textContent = k;
-    w.appendChild(a); w.appendChild(b);
-    return w;
+    return document.createTextNode(t);
   }
 
   function renderChildren(src, scope, out) {

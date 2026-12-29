@@ -5,8 +5,7 @@
   var box = document.getElementById('rb-contact');
 
   function text(el) { return el ? el.textContent.replace(/\s+/g, ' ').trim() : ''; }
-  // Text of a translated label, without its English subtitle (used for short notices).
-  function label(el) { var t = el && el.querySelector('.i18n-t'); return text(t || el); }
+  function label(el) { return text(el); }
 
   function copy(value, btn) {
     var done = function () {
@@ -76,12 +75,7 @@
       list.forEach(function (node) {
         var k = node.data.replace(/\s+/g, ' ').trim(), tr = k && dict[k];
         if (!tr || tr === k || !node.parentNode || skip(node.parentNode)) return;
-        var s = document.createElement('span'), a = document.createElement('span'), b = document.createElement('span');
-        s.className = 'i18n'; a.className = 'i18n-t'; b.className = 'i18n-en';
-        b.setAttribute('lang', 'en'); b.setAttribute('aria-hidden', 'true');
-        a.textContent = tr; b.textContent = k;
-        s.appendChild(a); s.appendChild(b);
-        node.parentNode.replaceChild(s, node);
+        node.data = node.data.replace(/\S(?:[\s\S]*\S)?/, tr);
       });
     };
     fix(document.body);

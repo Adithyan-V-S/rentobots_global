@@ -10,8 +10,8 @@ import { CONTACT } from './contact'
  *
  * Pages are written in English (/site). For another language the finished English page is
  * translated here, on the server, from a dictionary in /i18n/<code>.json
- * ({ "English text": "translation" }). Every translated piece keeps the English
- * underneath as a small subtitle (house rule for this site). Text with no translation yet
+ * ({ "English text": "translation" }). Only the translation is shown (no English
+ * subtitle). Text with no translation yet
  * simply stays in English, so a half-finished dictionary never breaks a page.
  *
  * URLs: English has no prefix (/products), other languages do (/zh/products).
@@ -274,9 +274,9 @@ export function localize(html: string, page: string, code: string) {
   html = html.replace(/(["'(])assets\//g, '$1/assets/')
 
   // The contact box (WeChat / email / phone) replaces WhatsApp; it is translated with the page.
-  html = html.replace(/<\/body>(?![\s\S]*<\/body>)/, `${contactBox()}\n<script src="/assets/js/global.js?v=1" defer></script>\n</body>`)
+  html = html.replace(/<\/body>(?![\s\S]*<\/body>)/, `${contactBox()}\n<script src="/assets/js/global.js?v=2" defer></script>\n</body>`)
 
-  // 1. Translate the body text (English stays underneath as a subtitle).
+  // 1. Translate the body text (translation only, no English subtitle).
   if (lang.code !== 'en') {
     // Attributes first (alt text, placeholders, labels): translation only.
     html = outsideScripts(html, (part) =>
@@ -289,10 +289,7 @@ export function localize(html: string, page: string, code: string) {
     for (const u of units) {
       const t = tr(u.key)
       if (!t) continue
-      const en = html.slice(u.start, u.end)
-      const out = u.option
-        ? `${escText(t.replace(/<\/?\d+\/?>/g, ''))} · ${en}`
-        : `<span class="i18n"><span class="i18n-t">${rebuild(t, u.tags)}</span><span class="i18n-en" lang="en" aria-hidden="true">${en.replace(/\sid="[^"]*"/g, '').replace(/<svg[\s\S]*?<\/svg>/g, '').replace(/<img\b[^>]*>/g, '').replace(/(<\/|<br\b)/g, '&lrm;$1')}</span></span>`
+      const out = u.option ? escText(t.replace(/<\/?\d+\/?>/g, '')) : rebuild(t, u.tags)
       html = html.slice(0, u.start) + out + html.slice(u.end)
     }
     // Page title and descriptions (for search engines and link previews).
@@ -344,6 +341,6 @@ export function localize(html: string, page: string, code: string) {
   html = html.replace(/(<nav class="rb-nav"[\s\S]*?)(<a class="rb-btn")/g, `$1${menus.desktop}\n$2`)
   html = html.replace(/(<nav aria-label="Mobile menu"[\s\S]*?)(<a class="rb-btn")/g, `$1${menus.mobile}\n$2`)
 
-  html = html.replace('</head>', '<link rel="stylesheet" href="/assets/css/global.css?v=2">\n</head>')
+  html = html.replace('</head>', '<link rel="stylesheet" href="/assets/css/global.css?v=3">\n</head>')
   return html
 }

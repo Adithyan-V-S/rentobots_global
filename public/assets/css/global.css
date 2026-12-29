@@ -1,31 +1,17 @@
-/* Rentobots global site: translations with English subtitles, language menu, contact box. */
+/* Rentobots global site: languages, language menu, contact box. */
 
 /* Chinese, Japanese and Korean use the visitor's own system fonts (no web-font download). */
 html:lang(zh-CN) body{font-family:'Inter','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','Source Han Sans SC',system-ui,sans-serif}
 html:lang(ja) body{font-family:'Inter','Hiragino Sans','Yu Gothic UI','Meiryo','Noto Sans JP',system-ui,sans-serif}
 html:lang(ko) body{font-family:'Inter','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',system-ui,sans-serif}
 
-/* A translated piece: translation on top, the English underneath in small, dimmer type. */
-.i18n{display:inline-block;max-width:100%}
-.i18n-t{display:block}
-.i18n-en{display:block;margin-top:.28em;font-size:max(11px,.62em);line-height:1.35;font-weight:400;letter-spacing:.01em;opacity:.6;text-transform:none;font-family:'Inter',system-ui,sans-serif}
-.i18n-en a{pointer-events:none}
-.i18n-en .i18n-en{display:none}
-/* Very large headings: keep the subtitle readable but modest. */
-h1 .i18n-en{font-size:max(13px,.3em);letter-spacing:0;margin-top:.6em}
-h2 .i18n-en{font-size:max(12px,.42em);letter-spacing:0;margin-top:.45em}
-/* Buttons and small labels: subtitle stays inside the button. */
-.rb-btn .i18n,.rb-ghost .i18n,button .i18n{text-align:center}
-.rb-dd-btn .i18n{text-align:left}
+/* Arabic: no letter-spacing anywhere (it pulls the joined letters apart). */
+html[dir="rtl"] body *{letter-spacing:0 !important}
 
 /* Language menu (desktop) */
 .rb-lang .rb-dd-btn{gap:6px;color:#E6E6E6}
 .rb-lang .rb-dd-menu{left:auto;right:-12px;min-width:170px}
 .rb-nav .rb-lang .rb-dd-menu a[aria-current]{color:rgb(63,193,255) !important}
-/* Right-to-left (Arabic): keep English subtitle punctuation at the end, and no letter-spacing on Arabic (it breaks the joined letters) */
-html[dir="rtl"] .i18n-en::before,html[dir="rtl"] .i18n-en::after{content:"\200E"}
-html[dir="rtl"] .i18n-t{letter-spacing:0 !important;font-family:'Inter','Segoe UI',Tahoma,'Noto Sans Arabic','Geeza Pro',system-ui,sans-serif !important}
-html[dir="rtl"] .rb-dd-btn .i18n{text-align:right}
 html[dir="rtl"] .rb-lang .rb-dd-menu{right:auto;left:-12px}
 
 /* Language list (mobile menu) */
@@ -59,5 +45,5 @@ html[dir="rtl"] .rb-contact-x{right:auto;left:14px}
 html:lang(zh-CN) [style*="text-transform: uppercase"]{font-family:'Geist Mono','PingFang SC','Microsoft YaHei','Noto Sans SC',ui-monospace,monospace !important}
 html:lang(ja) [style*="text-transform: uppercase"]{font-family:'Geist Mono','Hiragino Sans','Yu Gothic UI','Noto Sans JP',ui-monospace,monospace !important}
 html:lang(ko) [style*="text-transform: uppercase"]{font-family:'Geist Mono','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',ui-monospace,monospace !important}
-html:lang(zh-CN) .i18n-t,html:lang(ja) .i18n-t,html:lang(ko) .i18n-t{letter-spacing:.02em}
+html[dir="rtl"] [style*="text-transform: uppercase"]{font-family:'Geist Mono','Segoe UI',Tahoma,'Noto Sans Arabic','Geeza Pro',sans-serif !important}
 .rb-contact-msg[hidden]{display:none}
